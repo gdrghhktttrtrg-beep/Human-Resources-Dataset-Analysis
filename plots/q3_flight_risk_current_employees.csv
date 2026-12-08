@@ -1,0 +1,1234 @@
+EmployeeID,FirstName,LastName,Department,JobRole,OverTime,YearsAtCompany,Salary,RiskScore,RiskBand
+422B-53AC,Otis,Liquorish,Sales,Sales Executive,Yes,0,134537,0.8529387663987602,High
+018B-DF1E,Otha,Sopper,Sales,Sales Representative,Yes,0,24499,0.8355968808467154,High
+D8E6-5593,Pammy,Glenny,Sales,Sales Representative,Yes,0,51132,0.8305191528694028,High
+CEE1-DA0F,Fayth,Sowden,Technology,Software Engineer,Yes,4,40438,0.8192312120728786,High
+F45B-1442,Eddy,Dallaway,Human Resources,HR Executive,Yes,0,142773,0.7727604977534707,High
+BEBB-3E92,Flinn,Redferne,Human Resources,HR Executive,Yes,0,93008,0.7661437698877072,High
+26A0-5791,Hayden,Yokelman,Sales,Sales Representative,Yes,0,22696,0.7639113601733968,High
+D6F0-006B,Mathilde,Spieck,Technology,Data Scientist,Yes,1,31161,0.7631639362000016,High
+B77D-2FBD,Diannne,Real,Sales,Sales Executive,No,0,58923,0.7494720766111206,High
+B0C2-0E3D,Cindy,Mordanti,Sales,Sales Executive,Yes,1,48698,0.7423401626724947,High
+5B38-57D2,Dennie,Morrel,Technology,Software Engineer,Yes,2,29835,0.7420208211603572,High
+1268-3038,Christen,Hawtry,Technology,Data Scientist,No,0,32456,0.7383048830509883,High
+9758-DE2F,Modestine,Yeowell,Technology,Sales Executive,Yes,1,319619,0.724296138004461,High
+1BEA-3835,Hymie,Aseef,Technology,Software Engineer,Yes,2,21158,0.714402762372636,High
+FBAF-649F,Mathilda,Franchi,Technology,Machine Learning Engineer,Yes,0,53571,0.7128433049439064,High
+4795-4D3F,Tammy,Flaws,Technology,Data Scientist,Yes,0,28544,0.7090231267758672,High
+B684-6C98,Kane,Skillicorn,Sales,Sales Executive,Yes,0,96806,0.7020760437918189,High
+31E1-001F,Stevy,McArthur,Technology,Software Engineer,Yes,1,37954,0.692899009555534,High
+017D-0B97,Maison,Werndley,Sales,Sales Representative,Yes,2,22558,0.6835752857516197,High
+F220-AAA6,Caspar,Edgley,Technology,Software Engineer,Yes,1,51272,0.6706224739938303,High
+D8F6-DED3,Myrvyn,Edsell,Technology,Software Engineer,Yes,2,26752,0.6662319788572814,High
+F573-D043,Alice,Brabon,Sales,Sales Executive,No,1,70202,0.6620355108205597,High
+6614-06D8,Cullin,Uzzell,Sales,Sales Representative,No,0,29872,0.6608284761648975,High
+EFA2-B2D0,Liz,Durnford,Technology,Data Scientist,No,3,31254,0.6569755866637899,High
+A409-0113,Aurthur,Attoe,Human Resources,HR Business Partner,Yes,0,219195,0.6547064406284191,High
+1480-131D,Marabel,Horney,Sales,Sales Representative,No,0,35770,0.654427963455371,High
+5C56-DA86,Basilius,MacAlpin,Technology,Machine Learning Engineer,Yes,1,68302,0.6523144788184929,High
+CAA0-3971,Ives,Cranston,Sales,Sales Executive,No,0,51582,0.6522922083222703,High
+4875-109B,Molly,Lawdham,Sales,Sales Executive,Yes,4,52039,0.6451231491513676,High
+68C4-272C,Torey,Emanueli,Technology,Software Engineer,Yes,3,25208,0.6416892545181018,High
+D4FD-785B,Corina,Bellwood,Technology,Machine Learning Engineer,Yes,1,64882,0.6405509869146044,High
+ECD4-3FF7,Kenyon,Fawltey,Technology,Data Scientist,Yes,0,58408,0.6394503876760858,High
+6D1C-BAF1,Hans,Yewman,Technology,Senior Software Engineer,Yes,0,54824,0.638420247150804,High
+F991-17F5,Kalila,Bengochea,Technology,Software Engineer,Yes,1,89527,0.6383515894762846,High
+60E6-B1D9,Merill,Agg,Technology,Data Scientist,No,0,46521,0.6381583876011279,High
+30CC-0FDE,Ilyssa,Jacks,Sales,Sales Representative,No,0,44782,0.6372282482406478,High
+4A5B-6102,Gabby,Gartsyde,Technology,Senior Software Engineer,Yes,0,67873,0.637220369985991,High
+141B-D354,Ezmeralda,Harbach,Technology,Software Engineer,No,0,33306,0.6360460985910331,High
+EBF4-5928,Rudolph,MacDearmont,Sales,Sales Executive,No,0,63375,0.6339813590853749,High
+9F17-01F4,Orton,Vanichkin,Technology,Software Engineer,No,0,38906,0.6310664619979793,High
+860E-0FA9,Zonda,Lefeuvre,Technology,Software Engineer,Yes,0,54085,0.6280490213443004,High
+3BAB-C57E,Hashim,Payn,Technology,Data Scientist,Yes,1,26062,0.6279374050230558,High
+C9F5-9B2C,Duane,Colhoun,Sales,Sales Representative,No,1,34432,0.6239631689079957,High
+D210-D451,Titos,Ruston,Technology,Machine Learning Engineer,Yes,0,59158,0.623645398994579,High
+BE07-BE80,Clemmie,Heckner,Technology,Software Engineer,Yes,2,28824,0.6232128552100508,High
+C520-6F2B,Jena,Danzig,Technology,Data Scientist,Yes,6,45286,0.6167582736525654,High
+7A23-F185,Ephraim,Biaggetti,Sales,Sales Executive,Yes,0,62828,0.614536928212372,High
+2546-1312,Carlos,Galia,Technology,Data Scientist,No,5,61054,0.6126774044010579,High
+954A-3829,Karlene,Lockless,Technology,Software Engineer,Yes,1,31801,0.6118242067047189,High
+EFF6-9543,Arvin,Brody,Technology,Software Engineer,No,0,36431,0.6111286388724375,High
+7B84-8387,Richardo,Lowres,Technology,Data Scientist,No,0,34954,0.6103779315834688,High
+217C-7180,Hale,Patty,Technology,Data Scientist,No,1,27141,0.6083841568658381,High
+0A4E-1A4A,Aloysius,Holdren,Sales,Sales Executive,Yes,3,53014,0.6068231766197056,High
+9404-5428,Duke,Mungham,Technology,Software Engineer,Yes,1,35355,0.6061131787731936,High
+B670-21B2,Ellery,Hartopp,Sales,Sales Executive,Yes,3,70546,0.6041871656567588,High
+23E6-A67A,Faun,Gosson,Technology,Machine Learning Engineer,Yes,1,50352,0.6036071601009827,High
+84D4-D4C3,Naoma,Hebbard,Technology,Data Scientist,No,0,38258,0.6020535677246776,High
+86C5-8987,Cassaundra,Kenyam,Sales,Sales Executive,No,2,45220,0.6004428473893597,High
+CB16-C876,April,Beckwith,Technology,Data Scientist,No,0,26973,0.5988762540214563,High
+467E-977A,Jud,Melanaphy,Technology,Software Engineer,No,0,38508,0.5969904125060405,High
+8E8F-DDC8,Christoffer,Peaple,Sales,Sales Executive,Yes,1,38726,0.5956707247891182,High
+B727-FCF9,Evy,Bichener,Technology,Engineering Manager,No,0,227477,0.5953994468155163,High
+9C97-B634,Hyacinthie,Diperaus,Human Resources,Recruiter,No,0,21026,0.5935582678836389,High
+4268-9EAD,Hymie,Jedryka,Technology,Machine Learning Engineer,Yes,0,108352,0.5921330115978259,High
+90EB-28D4,Veronique,Tremelling,Sales,Sales Representative,No,5,26608,0.5914909030216493,High
+B6B9-E5BE,Land,Brigge,Technology,Data Scientist,No,0,21454,0.5881659713371717,High
+64C2-2806,Gareth,Oleksiak,Technology,Data Scientist,No,0,36353,0.5805708854675892,High
+648E-FE5F,Tabb,McInnes,Sales,Sales Executive,No,4,58914,0.5801732124798545,High
+0F2B-3457,Steven,Bucktrout,Sales,Sales Executive,Yes,1,74458,0.5801641245697066,High
+70CB-4A9B,Rivkah,Hurdle,Technology,Data Scientist,Yes,3,28797,0.5762082692878066,High
+6D3B-AD28,Zsa zsa,Valentin,Sales,Sales Executive,No,5,94810,0.5760386749288486,High
+1787-DF90,Michail,Pimblotte,Sales,Sales Representative,Yes,1,70455,0.5734457773072493,High
+CABE-0B62,Laura,Janiak,Sales,Sales Executive,No,0,121414,0.5733514128066178,High
+E529-A8FA,Julius,Smorfit,Technology,Software Engineer,No,1,22382,0.5708449942201256,High
+543B-0EE5,Theodore,Parrington,Technology,Software Engineer,No,0,20418,0.5697085449243243,High
+14CF-051D,Prent,Salkeld,Human Resources,Recruiter,No,0,20778,0.5689366109819829,High
+0C54-705D,Grata,Yannoni,Sales,Manager,No,1,291477,0.5688998640621262,High
+4626-5168,Tades,Haggith,Sales,Sales Representative,No,0,32480,0.5682382998945147,High
+B529-2745,Randall,Worswick,Sales,Sales Representative,No,3,27961,0.566769059733677,High
+5A29-B9F4,Nicoli,Shavel,Human Resources,HR Executive,No,2,149734,0.5630822515817048,High
+E368-3CF3,Reinaldos,LAbbet,Sales,Sales Representative,No,0,61582,0.5629056170909316,High
+3F3F-E438,Kathleen,Wanjek,Technology,Software Engineer,Yes,1,53912,0.5607901034645508,High
+1368-8327,Nataniel,Garrattley,Technology,Data Scientist,Yes,1,78467,0.5597970561117777,High
+6064-D1F0,Hatty,Noades,Technology,Software Engineer,Yes,1,65743,0.5592982268660854,High
+56FC-5C6E,Donovan,Sycamore,Sales,Sales Executive,No,1,128192,0.556509892065154,High
+5DBA-93C9,Allys,Bourdice,Technology,Data Scientist,No,0,21202,0.5555062540740714,High
+1A2D-52EC,Mag,Groves,Technology,Software Engineer,Yes,6,39636,0.5552747462468727,High
+10E9-4C86,Ignacius,Dockrill,Technology,Data Scientist,Yes,8,44057,0.5534060243876343,High
+D051-2C2D,Welby,Chansonnau,Sales,Sales Executive,No,0,39145,0.552666732472654,High
+A5CD-8AB8,Hildagarde,Marks,Technology,Software Engineer,No,0,24906,0.5524004673247187,High
+D5BA-1C8B,Keefe,Teacy,Technology,Machine Learning Engineer,Yes,1,50502,0.5520059422669368,High
+C509-6E46,Ulrica,Butterworth,Technology,Senior Software Engineer,Yes,1,51802,0.550443979300589,High
+0FC3-2572,Bertie,Tarling,Sales,Sales Representative,No,3,28898,0.5500163537350503,High
+0602-02AB,Lynnet,Foord,Sales,Manager,No,0,487746,0.5499832827022715,High
+03D5-622D,Aurora,Whate,Sales,Sales Executive,Yes,1,54355,0.549933103305688,High
+AAD3-BCC1,Nikita,Pettis,Sales,Sales Executive,No,0,74515,0.5481354214921867,High
+12A7-AFD6,Garrek,Riditch,Sales,Sales Executive,Yes,4,53530,0.5472804556970824,High
+7A5A-CC91,Anabal,Parkhouse,Sales,Sales Executive,No,4,45024,0.5470209889029487,High
+55A7-8D82,Allyn,Glyde,Human Resources,HR Executive,No,2,75948,0.5468299321436008,High
+5E73-CE19,Gus,Dyos,Technology,Software Engineer,Yes,0,314181,0.5465305620679206,High
+A81C-AB62,Max,Aronstein,Technology,Senior Software Engineer,Yes,1,36012,0.5461105384903021,High
+06B1-2653,Montgomery,Galliford,Technology,Software Engineer,No,0,27474,0.5456198899198245,High
+46E1-5086,Herculie,Wasielewicz,Sales,Sales Executive,Yes,0,74515,0.5449923635862869,High
+6051-1F41,Selestina,Ferrarello,Sales,Sales Executive,Yes,0,161538,0.5439611072109304,High
+001A-8F88,Christy,Jumel,Technology,Software Engineer,No,1,27763,0.5382401572641278,High
+04E6-6B61,Rodd,Haddow,Sales,Sales Executive,No,1,140158,0.5368159643740038,High
+5A8A-1547,Nora,Gittoes,Technology,Software Engineer,No,0,77905,0.5362448691854138,High
+AF04-23EA,Obadiah,Van Schafflaer,Technology,Analytics Manager,No,1,253019,0.5345730891942057,High
+CA98-86ED,Paulette,Albertson,Technology,Machine Learning Engineer,Yes,0,178472,0.5332040153656922,High
+5021-423E,Standford,Dodshun,Technology,Data Scientist,No,0,72639,0.5330107087981459,High
+401F-CC71,Ezekiel,Phipps,Sales,Sales Executive,No,0,139882,0.5328872565276559,High
+7BA2-EBDE,Borden,McGuiness,Sales,Manager,Yes,2,321244,0.5327958505471978,High
+B268-1642,Katerine,Maffione,Sales,Sales Executive,Yes,5,61686,0.5302975727394287,High
+8CF5-DC74,Karoline,Obray,Sales,Sales Executive,No,1,38066,0.5299726207672757,High
+974D-9F8F,Tove,Arnao,Sales,Sales Executive,No,1,59519,0.5283944491307959,High
+D676-2084,Shannon,Kuhnel,Human Resources,Recruiter,No,2,20583,0.5272503670277733,High
+4049-CF88,Jose,Davydzenko,Technology,Data Scientist,Yes,2,40341,0.5266673343436764,High
+6EB1-8442,Mellie,Ivie,Technology,Senior Software Engineer,Yes,1,145589,0.5263914724158811,High
+A7F8-24EA,Antonio,Nayer,Technology,Machine Learning Engineer,Yes,5,128126,0.5254884582672099,High
+0F53-9877,Verina,Bottrell,Technology,Data Scientist,No,3,100576,0.525363634389362,High
+EFB8-ED99,Jilli,Allsupp,Sales,Sales Executive,Yes,5,43158,0.524974006198423,High
+921D-AE10,Greer,MacDearmaid,Sales,Sales Executive,No,0,236103,0.5246493169432549,High
+BC21-2167,Aldin,Barens,Technology,Senior Software Engineer,No,1,187698,0.5240487687025805,High
+03D9-FF08,Lynnette,Portinari,Technology,Software Engineer,No,2,44135,0.523727069587875,High
+D6BA-10A1,Leandra,Keepin,Technology,Data Scientist,No,1,43030,0.523482625754094,Medium
+372C-E204,Doralia,Vassie,Technology,Data Scientist,Yes,0,455643,0.5221570454583917,Medium
+5EE9-CFCF,April,Brunicke,Technology,Engineering Manager,Yes,2,309371,0.5221494944145006,Medium
+91C3-F892,Daryl,Whittlesea,Technology,Data Scientist,No,0,34024,0.521104596328603,Medium
+2BF6-ACD3,Kimmy,Waples,Technology,Software Engineer,No,0,47707,0.5206845143814651,Medium
+ACB2-6640,Julee,Corfield,Sales,Sales Executive,No,4,75250,0.5202945364736026,Medium
+6FB9-A624,Marc,Calver,Technology,Senior Software Engineer,No,0,92995,0.5192988189369637,Medium
+3182-7F44,Bethany,Dawks,Technology,Software Engineer,No,1,25114,0.5187125554586247,Medium
+D380-A175,Fritz,St. Quintin,Sales,Sales Representative,No,0,22889,0.5166775166267754,Medium
+90C4-1053,Diann,Brightie,Technology,Machine Learning Engineer,Yes,2,41342,0.5165378882440955,Medium
+0317-B7BC,Ronni,Beechcraft,Sales,Sales Executive,Yes,2,72622,0.5162659339369492,Medium
+C472-DAAD,Raf,Laraway,Sales,Sales Executive,Yes,0,59962,0.5150966197693089,Medium
+48B9-8A61,Clarita,Chetter,Technology,Machine Learning Engineer,Yes,1,42900,0.5133335090713941,Medium
+0B49-32CD,Nettle,Manwaring,Technology,Data Scientist,No,2,41179,0.5118395826113717,Medium
+9C6C-E5CE,Damon,Nice,Technology,Data Scientist,No,5,29890,0.511464530548663,Medium
+5F99-4E0B,Marcos,Bowcher,Human Resources,HR Executive,Yes,1,70809,0.5111263503620124,Medium
+1A82-AF2C,Keriann,Umbers,Technology,Senior Software Engineer,Yes,1,380248,0.5104213245508817,Medium
+D92F-63AD,Gabey,Whitloe,Technology,Data Scientist,No,1,32322,0.510060388397906,Medium
+B324-A703,Cherri,Lugg,Technology,Software Engineer,No,0,36554,0.5093826865405261,Medium
+1EA5-85A8,Lovell,Clee,Technology,Machine Learning Engineer,No,0,71821,0.5076366724017948,Medium
+B0C8-E3DF,Eleanor,Escalero,Human Resources,Recruiter,No,1,25838,0.5063281533901801,Medium
+4D07-1452,Duke,Whittenbury,Sales,Sales Executive,No,2,46750,0.5053924035257451,Medium
+5605-237E,Linell,Lack,Technology,Data Scientist,Yes,7,34047,0.5052201174151711,Medium
+6163-2BE8,Tracey,Joynson,Sales,Sales Executive,No,0,181293,0.5037929970778483,Medium
+F852-C94D,Arni,Maciunas,Sales,Sales Executive,No,1,47553,0.5014118723508593,Medium
+7815-7CAF,Moore,Ingleson,Technology,Software Engineer,No,1,65642,0.5010407958704421,Medium
+35D2-818A,Sonja,Crone,Technology,Software Engineer,Yes,5,62602,0.5010379306419545,Medium
+F749-A0E8,Marie,Klehn,Technology,Software Engineer,No,0,66119,0.5009546076300417,Medium
+8EBD-B3E8,Sutherland,Kick,Technology,Software Engineer,Yes,4,40079,0.4995335559908658,Medium
+C28E-0CC3,Urbano,Akett,Technology,Software Engineer,No,0,41539,0.49890041024384557,Medium
+078A-E0F5,Antonino,Gillcrist,Sales,Sales Executive,No,0,52198,0.49732140685664744,Medium
+A3AE-B510,Cameron,Spencook,Technology,Engineering Manager,Yes,0,353335,0.4964524536192798,Medium
+BC20-368E,Flem,Simenon,Sales,Manager,Yes,1,265712,0.4951010104516042,Medium
+A53B-DF3C,Sadye,Wiggin,Technology,Data Scientist,Yes,4,39732,0.4930595857497178,Medium
+D6AB-ED90,Pen,Glanister,Technology,Software Engineer,No,0,29329,0.49036268653969095,Medium
+A1AB-EE7C,Neala,Spandley,Sales,Sales Executive,No,2,105091,0.4894188973260965,Medium
+6731-1425,Robyn,Takis,Technology,Machine Learning Engineer,Yes,1,262392,0.4893864174570413,Medium
+8695-09EC,Lyda,Everall,Technology,Machine Learning Engineer,No,0,249325,0.48889718103417384,Medium
+4FBA-4591,Sib,Coughan,Sales,Sales Executive,Yes,3,241646,0.4887403201976314,Medium
+EF95-30A5,Gregoire,Bilbrook,Technology,Senior Software Engineer,No,3,57603,0.48845652875558104,Medium
+FC2A-4F21,Torre,Blazynski,Sales,Sales Executive,No,0,173656,0.4870775455777174,Medium
+F1A4-58F5,Blake,Duffrie,Technology,Senior Software Engineer,Yes,0,71551,0.48460739223290944,Medium
+2BE9-93DB,Walden,Hartigan,Sales,Sales Executive,No,1,53387,0.48299030896337103,Medium
+85B2-41F5,Tessa,De Cristoforo,Technology,Data Scientist,No,0,39722,0.4807748725746726,Medium
+116F-33F1,Iain,MacNeilly,Sales,Sales Executive,No,0,65010,0.47930887318962706,Medium
+8B55-CBEC,Symon,Raisher,Technology,Senior Software Engineer,No,0,291663,0.4776963453458451,Medium
+5982-CF7A,Haley,Macilhench,Technology,Machine Learning Engineer,No,0,69344,0.47687411854330075,Medium
+DD00-92BB,Clementia,Beswick,Sales,Sales Executive,No,1,46813,0.4749119056189035,Medium
+B0B9-19C6,Lorna,Kuzma,Sales,Sales Executive,No,1,48716,0.4733049654368702,Medium
+9DB8-F763,Marlin,Upcraft,Technology,Data Scientist,No,2,26406,0.47281653738496787,Medium
+22C9-83A6,Chick,Ballach,Technology,Software Engineer,No,0,38717,0.4727775129849735,Medium
+6725-A678,Gus,Redhouse,Sales,Sales Executive,No,0,61811,0.47258109367146545,Medium
+2C0F-AAE2,Norton,Rigolle,Technology,Senior Software Engineer,Yes,3,187372,0.47137033599231964,Medium
+FADC-21F2,Barbra,Lanceter,Technology,Data Scientist,Yes,3,40342,0.470317444508028,Medium
+C4F7-E118,Brit,Seine,Technology,Data Scientist,No,0,72355,0.4672515973937368,Medium
+ECDA-E9F0,Conway,Huntall,Technology,Machine Learning Engineer,No,0,55170,0.46593845564388237,Medium
+56D1-790E,Richmound,Chisnall,Technology,Engineering Manager,Yes,0,273739,0.4656132804492232,Medium
+3A96-07A5,Teena,Nassey,Sales,Sales Executive,Yes,3,52975,0.46557021620498645,Medium
+B679-F7C9,Hillard,Ell,Technology,Software Engineer,Yes,7,113448,0.46540094928562203,Medium
+626D-4669,Gerardo,Geggus,Technology,Senior Software Engineer,No,2,51906,0.4645017217938471,Medium
+C1BA-AB7C,Gorden,Ferriby,Technology,Engineering Manager,No,0,118176,0.46393390230724685,Medium
+259B-6C50,Raddie,Ballance,Sales,Sales Executive,Yes,6,45880,0.46370611564237857,Medium
+BE54-B2AF,Nelia,Abramowitz,Technology,Machine Learning Engineer,No,0,46714,0.4635913870461528,Medium
+C973-E8E5,Bertie,Murrells,Technology,Software Engineer,Yes,5,57722,0.46327512865855697,Medium
+A105-470B,Sancho,Mundle,Technology,Software Engineer,Yes,6,23993,0.46195119349693087,Medium
+542E-321D,Spencer,Gabitis,Technology,Machine Learning Engineer,No,0,248259,0.4581385419938734,Medium
+E911-EAF3,Bell,Paolacci,Technology,Data Scientist,No,0,26973,0.45741704480849477,Medium
+E164-4C29,Venita,Rottery,Sales,Sales Executive,No,1,76482,0.4571047026083796,Medium
+6BC3-7371,Gussi,Rodrig,Sales,Sales Executive,No,0,49100,0.45652372164450195,Medium
+FD1A-92C2,Belvia,Dockrell,Sales,Sales Executive,No,0,225565,0.4556478135504771,Medium
+106F-F7C7,Amelia,Izard,Technology,Analytics Manager,Yes,4,168483,0.4532290822265141,Medium
+81BE-17CD,Frederick,Cheley,Technology,Data Scientist,Yes,9,35126,0.45171510611349336,Medium
+0E79-8257,Noby,Lifton,Technology,Data Scientist,No,6,28139,0.45017901545383515,Medium
+5154-0F13,Hilary,Easlea,Sales,Sales Executive,No,0,37645,0.44994284958248343,Medium
+2926-D386,Son,Crowther,Technology,Machine Learning Engineer,Yes,3,93015,0.44954022247760855,Medium
+2114-EC1F,Elliott,Franciskiewicz,Sales,Sales Executive,No,0,106476,0.4489072474416053,Medium
+B140-AF36,Marjy,Matveyev,Human Resources,Recruiter,No,0,31024,0.4470810818262601,Medium
+AF11-04C3,Joni,Byre,Sales,Manager,No,6,149813,0.4459418413393662,Medium
+0B19-EFB2,Ada,Bynold,Technology,Engineering Manager,Yes,4,300594,0.4451485653299136,Medium
+27CD-A6BF,Fabiano,Edkins,Technology,Software Engineer,Yes,7,45276,0.4446663744593974,Medium
+1E2C-A267,Gerick,Archibould,Sales,Sales Executive,No,2,65489,0.4445172284310878,Medium
+28CA-379D,Adorne,Beatens,Sales,Sales Representative,No,0,21506,0.4444921940205748,Medium
+AA6C-B0D6,Benedick,Lovekin,Sales,Sales Executive,No,0,118961,0.44440334193642556,Medium
+F245-F338,Jamie,Lavery,Sales,Sales Executive,No,0,62054,0.44313627478532697,Medium
+5F2E-A68B,Evangelin,Desantis,Technology,Software Engineer,No,7,60834,0.44230850288759826,Medium
+E899-A860,Freedman,Meehan,Sales,Sales Executive,Yes,8,110076,0.4422885605486575,Medium
+F3AE-DEF2,Vern,Foord,Technology,Machine Learning Engineer,No,1,42308,0.442160366225502,Medium
+9160-043F,Jemie,Tasseler,Technology,Machine Learning Engineer,No,0,220896,0.4417589813249503,Medium
+ECC7-B638,Patrice,Boorman,Sales,Sales Executive,No,4,41741,0.4406319554815868,Medium
+342B-0932,Giorgio,Ginger,Technology,Software Engineer,Yes,3,29558,0.44019738045448625,Medium
+3F25-EF5E,Tybalt,Horlick,Sales,Sales Representative,No,2,33750,0.4394787485376478,Medium
+74B4-CB7A,Eddi,Holywell,Human Resources,HR Business Partner,Yes,5,240035,0.43836306188868795,Medium
+E861-52CB,Whitney,Latore,Technology,Analytics Manager,No,0,192073,0.43816187466227624,Medium
+4044-F6D4,Erny,Waywell,Technology,Senior Software Engineer,Yes,0,271683,0.43809578073334976,Medium
+7623-9AF1,Sosanna,Armstrong,Technology,Data Scientist,No,5,46809,0.43807515952389137,Medium
+A4FE-424E,Domenic,Lorenc,Technology,Senior Software Engineer,Yes,0,311310,0.43730904212927585,Medium
+ACF7-5B99,Janeczka,Osmond,Sales,Sales Executive,Yes,7,97811,0.4370262695873323,Medium
+781F-6C21,Eugenio,Sempill,Sales,Manager,Yes,2,327587,0.43619921649983207,Medium
+9536-9492,Ingelbert,Kennerley,Technology,Software Engineer,Yes,2,42687,0.4353607185689227,Medium
+A12D-DAF8,Aurelie,Littlejohn,Sales,Sales Executive,No,0,41708,0.4349520753077204,Medium
+8292-6635,Hy,Goodin,Sales,Sales Executive,No,7,127450,0.43339638150424986,Medium
+5C87-D7BB,Malory,Dumbelton,Technology,Software Engineer,Yes,5,67151,0.4333056738114525,Medium
+FB4B-067E,Adan,Sunderland,Technology,Engineering Manager,Yes,5,442820,0.43324059175002566,Medium
+A2AE-FD61,Conrado,Brearley,Technology,Data Scientist,No,1,89960,0.4331010028583055,Medium
+BC43-E62B,Bria,Hendrickx,Technology,Software Engineer,No,2,29956,0.4310307269787302,Medium
+5EB3-47F6,Cthrine,Harg,Sales,Sales Executive,Yes,3,73498,0.43083349484595873,Medium
+3747-3110,Sarge,Antowski,Technology,Software Engineer,Yes,5,35776,0.430804299478529,Medium
+2D04-D0A5,Rosaline,Ferrieri,Sales,Sales Executive,No,2,126008,0.42881125470109505,Medium
+E151-8C7D,Frederica,Crosthwaite,Technology,Software Engineer,Yes,4,41243,0.42851420266618123,Medium
+135D-DF79,Lew,Muzzall,Sales,Sales Executive,No,0,72639,0.4265565191429001,Medium
+D529-0BC2,Katharina,Nehlsen,Technology,Data Scientist,Yes,5,38775,0.42648639953497103,Medium
+611A-F218,Kenna,Dougary,Technology,Data Scientist,No,0,24504,0.4252628854702646,Medium
+078D-B654,Cob,Cruikshank,Technology,Senior Software Engineer,No,0,113262,0.42464585642112523,Medium
+2796-828F,Bar,Dunphy,Sales,Sales Executive,No,3,58270,0.42385877237351793,Medium
+E496-0D9E,Waldon,Heyball,Sales,Sales Executive,No,0,63478,0.4237629555201986,Medium
+9C27-3F5C,Kinna,Krzyzowski,Technology,Software Engineer,Yes,3,32930,0.42303067620296614,Medium
+F346-3882,Algernon,Crudginton,Sales,Sales Executive,No,1,200802,0.4228318787299844,Medium
+1A9A-17A3,Fifi,Stabler,Sales,Sales Executive,No,1,46546,0.4224911807313108,Medium
+3DCC-7FA4,Sherrie,Chantler,Sales,Manager,Yes,3,311448,0.4219280617172895,Medium
+4FA9-D343,Consolata,Risom,Sales,Sales Executive,No,1,60810,0.42069708331934025,Medium
+7696-E50D,Mignonne,Dalton,Technology,Software Engineer,Yes,2,34133,0.41847045501904107,Medium
+61E5-836E,Frederigo,Wichard,Technology,Software Engineer,No,4,35199,0.4174248074866365,Medium
+86E9-319B,Kirby,Denison,Technology,Software Engineer,No,3,26451,0.41715457047076504,Medium
+964B-0E97,Dayna,Hutchin,Technology,Senior Software Engineer,No,0,111619,0.4170105014121791,Medium
+FB1F-9947,Gerianne,Redhouse,Technology,Machine Learning Engineer,Yes,4,106418,0.4147029927601058,Medium
+75CF-67E0,Andra,Stickney,Technology,Data Scientist,Yes,4,28926,0.41282366316265173,Medium
+A663-B3DF,Wynny,Pechell,Sales,Sales Executive,No,1,175032,0.41236019008545716,Medium
+F9E1-87E9,Briana,Bubeer,Sales,Sales Executive,Yes,8,193190,0.41191842538752604,Medium
+C8FA-B6FE,Galen,Kabos,Technology,Senior Software Engineer,Yes,3,54171,0.41091989745630136,Medium
+D962-9E69,Esteban,Guiraud,Technology,Data Scientist,No,2,29490,0.4102058950090296,Medium
+4C99-E626,Friederike,Wandrey,Technology,Data Scientist,No,4,96779,0.40995269488962244,Medium
+7CDB-25C4,Isaac,Tomini,Technology,Senior Software Engineer,Yes,2,54114,0.4092585121573456,Medium
+465A-91D1,Ranna,Crosbie,Sales,Sales Representative,No,9,43753,0.4091677551728442,Medium
+324B-F4DF,Hestia,Fishlee,Technology,Software Engineer,No,0,42097,0.40676728447516713,Medium
+5C28-D944,Kaine,Izak,Technology,Software Engineer,No,0,42946,0.4061291076269701,Medium
+6A8B-EC82,Averill,Dwyr,Sales,Sales Executive,Yes,7,82312,0.4056338677356859,Medium
+8733-BC3C,Kerwinn,Fassum,Technology,Software Engineer,Yes,6,81726,0.4043176163882973,Medium
+6957-5180,Ania,Osboldstone,Sales,Sales Executive,Yes,2,113501,0.40387747989962847,Medium
+812D-7475,Lucius,Plimmer,Technology,Data Scientist,No,0,20526,0.4038605826758661,Medium
+924E-1035,Scot,Gamlen,Sales,Sales Executive,Yes,5,58345,0.40203055651682845,Medium
+DCD4-C785,Ilysa,Cattroll,Sales,Sales Representative,Yes,8,38382,0.4017906283551448,Medium
+DB6B-88DA,Lindie,Oliver-Paull,Technology,Software Engineer,Yes,4,48570,0.40129182681017284,Medium
+8700-828F,Marlo,McKim,Technology,Software Engineer,No,0,34257,0.40105494370322314,Medium
+A6AA-56AE,Corie,Rizzardo,Technology,Software Engineer,No,1,28346,0.40027951052756655,Medium
+138C-2AEA,Susannah,Gorioli,Sales,Sales Representative,No,2,27053,0.3974427541511237,Medium
+F9D2-5579,Nancie,Storck,Technology,Senior Software Engineer,No,1,49516,0.3959008378040088,Medium
+A687-74F8,Say,Slyme,Technology,Software Engineer,No,0,29266,0.3929791203175342,Medium
+994A-5F84,Vance,Norsworthy,Sales,Sales Representative,No,4,37461,0.3922098628876452,Medium
+79D0-C935,Madelle,Robak,Technology,Software Engineer,Yes,6,37423,0.3917259644019177,Medium
+ED49-73D3,Carita,Frazier,Sales,Sales Executive,Yes,9,134427,0.3912669929141619,Medium
+2EC6-E2E0,Ferne,Humbell,Technology,Software Engineer,No,0,144071,0.39108962756503024,Medium
+07F1-62C3,Bertrand,Davidsen,Technology,Software Engineer,Yes,7,39001,0.3896887675505977,Medium
+DF11-9C46,Dulci,Sheryn,Technology,Software Engineer,Yes,9,152314,0.38928621005630915,Medium
+4F1D-6F75,Corry,Redwall,Technology,Senior Software Engineer,No,1,49005,0.387709805423905,Medium
+1A38-1D62,Maurise,Shaxby,Technology,Data Scientist,Yes,4,36862,0.3874743788026065,Medium
+0D60-C312,Erica,Delany,Technology,Machine Learning Engineer,Yes,1,228427,0.38726014900796707,Medium
+BAE6-B5DE,Pammi,Biernat,Technology,Data Scientist,No,2,33354,0.3871157183133823,Medium
+45BA-6683,Hort,Rawstron,Technology,Data Scientist,Yes,5,47648,0.38609553301243726,Medium
+3CCD-CF5F,Stesha,McCay,Sales,Sales Executive,No,1,183057,0.38415620072694173,Medium
+9E87-533E,Cindi,Dudgeon,Sales,Manager,No,1,225831,0.38411660094593086,Medium
+4C06-7031,Jaine,Pashan,Technology,Engineering Manager,No,1,286660,0.3841011815197458,Medium
+1E20-2FFF,Addison,McCormack,Sales,Sales Executive,No,2,327674,0.3825542838582139,Medium
+556B-374A,Ralf,Moulton,Sales,Sales Executive,No,1,135160,0.3821272439158287,Medium
+1053-41B1,Andy,Lingwood,Technology,Data Scientist,No,1,31014,0.3818394345804482,Medium
+AA3A-EC19,Townsend,Dunrige,Technology,Engineering Manager,Yes,1,439935,0.3811004099388731,Medium
+CF5D-0E32,Fairfax,Leyre,Technology,Software Engineer,Yes,3,22462,0.3807140069766528,Medium
+9112-D01B,Emmie,Lauchlan,Sales,Manager,Yes,2,266449,0.3789958452470534,Medium
+3A20-7C3E,Jerrie,Carlos,Technology,Software Engineer,No,6,52210,0.37782115833606783,Medium
+D6BB-FEDF,Galen,Rocca,Technology,Data Scientist,Yes,7,109172,0.37767894602664726,Medium
+3A0A-B70A,Matteo,Bonallack,Technology,Software Engineer,No,0,32191,0.3775436260425583,Medium
+4F22-FF67,Care,Ireland,Technology,Software Engineer,Yes,6,28156,0.3772313653043567,Medium
+BC5E-3B7B,Farra,Boffey,Sales,Sales Representative,No,3,24174,0.37695670491870553,Medium
+04D3-B8D3,Ann,Sivorn,Technology,Senior Software Engineer,No,0,158437,0.3756759521889923,Medium
+7ED6-BEC8,Danika,Corbet,Technology,Software Engineer,No,0,38009,0.37532933394013546,Medium
+54D0-5A71,Dur,Lebarree,Technology,Software Engineer,Yes,3,33443,0.37476734134383216,Medium
+8291-DE04,Ring,Miles,Technology,Data Scientist,No,3,31342,0.37463245791674493,Medium
+E442-5985,Bear,Bertolin,Technology,Data Scientist,No,0,124429,0.3743906571802279,Medium
+097B-A688,Hillard,Hulson,Technology,Data Scientist,Yes,5,26198,0.372099359076236,Medium
+ACD5-5FA2,Judye,Offield,Sales,Sales Representative,Yes,7,70787,0.37144654734376054,Medium
+666A-B076,Huberto,Coppins,Technology,Software Engineer,No,2,62828,0.3712895188017648,Medium
+A08B-F4B1,Antone,Pinchback,Technology,Machine Learning Engineer,No,0,240197,0.3680668942334419,Medium
+2EB9-9D31,Cybill,Mitkin,Human Resources,HR Executive,No,1,78265,0.3666050161539834,Medium
+9E8E-F2FF,Dix,Presley,Sales,Sales Executive,No,3,65432,0.36658756927749164,Medium
+9BC9-1288,Adelheid,Battersby,Sales,Sales Executive,Yes,7,45046,0.36657215570452556,Medium
+5F5B-83B1,Michelina,Chester,Technology,Engineering Manager,Yes,5,293425,0.36590869581904706,Medium
+A067-9F4F,Murray,Rooms,Sales,Sales Executive,No,2,215246,0.36528745783789945,Medium
+7961-A93B,Jerome,Maden,Technology,Analytics Manager,Yes,6,393103,0.3648281665909572,Medium
+8941-0BAC,Tracee,Gaukroger,Sales,Sales Executive,No,1,145929,0.36376520548992064,Medium
+23B5-93C9,Carlita,Ivanenko,Technology,Software Engineer,No,0,103429,0.36309524932524184,Medium
+0C5B-2EF4,Amery,Theunissen,Technology,Software Engineer,No,1,28506,0.3611834262004417,Medium
+E523-D168,Sheffield,Feldon,Sales,Sales Executive,Yes,7,68638,0.3611333079876332,Medium
+3412-9077,Grenville,Freckleton,Technology,Data Scientist,No,1,38749,0.3607535576707079,Medium
+42F5-707F,Wilburt,Feldhuhn,Technology,Senior Software Engineer,Yes,4,81034,0.36067744534847274,Medium
+F062-0B8F,Caty,Avarne,Technology,Analytics Manager,No,0,374977,0.36055610058952686,Medium
+CE47-9991,Layton,Ord,Sales,Sales Executive,No,0,194967,0.3597660295700473,Medium
+0D92-C1D0,Shandeigh,McCaster,Technology,Machine Learning Engineer,No,0,125232,0.35975426889067136,Medium
+0CFA-28A3,Duff,Rioch,Human Resources,HR Executive,Yes,3,42303,0.35786366765433913,Medium
+3F9D-8094,Denys,Ponten,Sales,Sales Executive,No,1,65960,0.35720969428761223,Medium
+C395-8C36,Curcio,Franek,Human Resources,Recruiter,Yes,10,53616,0.35606917925445486,Medium
+F5B1-A266,Arly,Fleetham,Technology,Software Engineer,No,1,36677,0.3560268139312118,Medium
+5000-8203,Otha,Lehrmann,Technology,Analytics Manager,Yes,2,445906,0.35576190446403616,Medium
+AFC3-E23F,Julissa,Fosbraey,Technology,Data Scientist,No,1,423941,0.35543604113017985,Medium
+30CC-9AD8,Maximo,Poundford,Technology,Senior Software Engineer,Yes,2,54899,0.35479918252847137,Medium
+2A9F-6BD2,Murdock,Shayes,Sales,Sales Executive,Yes,3,183768,0.35423814217305494,Medium
+DF5F-5ED9,Marilee,Moreton,Technology,Analytics Manager,Yes,8,281175,0.3539324189636388,Medium
+B49A-7D79,Freedman,Kensington,Technology,Software Engineer,Yes,7,22986,0.3533739403006832,Medium
+4C72-E72F,Sharlene,MacGuffog,Sales,Sales Executive,Yes,4,54841,0.35214342041682634,Medium
+0BEE-FC20,Sherill,Covotti,Sales,Manager,No,1,413946,0.35041097212528044,Medium
+5E9A-FE30,Lindy,Carratt,Technology,Data Scientist,Yes,8,88609,0.34997298495930457,Medium
+FADE-8191,Venita,MacCague,Technology,Data Scientist,No,2,85987,0.3485780181021002,Medium
+5E53-1897,Hamish,Carlsen,Technology,Software Engineer,Yes,5,87483,0.3468854025005399,Medium
+E47D-E3C5,Kerry,Orrell,Technology,Software Engineer,Yes,7,33180,0.3457275323472566,Medium
+D471-4BFF,Dew,Jinkinson,Sales,Sales Executive,No,3,45410,0.34456669898842307,Medium
+C4F0-F933,Vassily,Bazoge,Technology,Senior Software Engineer,Yes,1,193287,0.3445631667194216,Medium
+FC47-1953,Barby,Plaid,Technology,Data Scientist,No,6,31931,0.3443711722078564,Medium
+E210-F193,Karia,Bartunek,Technology,Machine Learning Engineer,No,2,151229,0.34410056787598997,Medium
+AB61-2A7E,Mala,Van Castele,Sales,Sales Representative,No,2,20802,0.34287662824841825,Medium
+7B9D-8612,Gizela,Pauncefoot,Sales,Sales Executive,Yes,9,133865,0.342553627151663,Medium
+218E-AB6F,Mickie,D'Abbot-Doyle,Technology,Engineering Manager,No,1,380905,0.34238044154034625,Medium
+CBCB-9C9D,Leonerd,Aland,Sales,Sales Executive,Yes,10,157718,0.34187436865884685,Medium
+576B-6628,Bing,O'Heyne,Sales,Sales Representative,No,2,22778,0.34133627135954775,Medium
+DB54-E47D,Violet,Pearsall,Technology,Data Scientist,No,4,45850,0.3403686951736297,Medium
+284C-8CB0,Dennison,Mouncey,Technology,Software Engineer,No,3,40115,0.3392013845600097,Medium
+FF42-EA28,Madella,Worham,Technology,Data Scientist,No,0,28246,0.33906771850038603,Medium
+6A3B-A838,Moss,Standeven,Technology,Data Scientist,No,1,41092,0.33787187548974484,Medium
+32F1-6903,Mariya,Mattheus,Technology,Software Engineer,No,0,26960,0.33751241127589693,Medium
+AD81-458F,Robbert,Molson,Technology,Machine Learning Engineer,No,1,254834,0.3371906566355804,Medium
+425F-4D2D,Kimberlyn,Preston,Sales,Sales Executive,Yes,4,57742,0.3362129770825398,Medium
+4DE2-9EB3,Isacco,Origan,Technology,Software Engineer,No,1,27782,0.3359000440250476,Medium
+3051-927B,Gisella,McRannell,Human Resources,HR Business Partner,No,0,443218,0.3351783069281947,Medium
+BAA6-30C4,Tawnya,Saywood,Sales,Manager,No,1,202322,0.334731677345944,Medium
+6819-65F3,Derward,Darco,Technology,Software Engineer,No,1,26137,0.33443567070401115,Medium
+24FA-A637,Giordano,Baum,Technology,Data Scientist,No,3,28953,0.3329374551456178,Medium
+3CFD-6622,Adelina,Bittlestone,Technology,Analytics Manager,No,3,513325,0.3325798005534828,Medium
+3D47-6A75,Burch,Albers,Sales,Manager,No,1,374781,0.33202265595764774,Medium
+2FAE-9278,Ettore,Gorusso,Technology,Senior Software Engineer,Yes,6,92798,0.328345560856238,Medium
+D5B3-425C,Lenard,Bouts,Sales,Sales Representative,No,6,36101,0.3281962771049335,Medium
+8233-2483,Sheba,McCromley,Human Resources,Recruiter,Yes,10,47995,0.328033723974792,Medium
+503B-AACE,Cherilynn,Swafford,Technology,Data Scientist,No,4,23198,0.3271106899781471,Medium
+F532-0DAF,Byrle,Fright,Technology,Software Engineer,No,2,44076,0.3270410002383746,Medium
+D86B-2E5E,Michele,Deane,Sales,Sales Executive,Yes,7,91202,0.3260380187777124,Medium
+59F5-F57D,Lilly,Nancarrow,Technology,Senior Software Engineer,Yes,7,59981,0.3236955593337226,Medium
+2A20-28CD,Dody,Stiggles,Technology,Data Scientist,No,8,58828,0.3230729757254518,Medium
+3E50-011E,Carol,Burgill,Technology,Machine Learning Engineer,Yes,5,158330,0.3206932277084823,Medium
+C026-3E38,Garv,Tockell,Technology,Machine Learning Engineer,Yes,7,220234,0.3204412495060814,Medium
+E9AB-3F99,Babb,Rosas,Technology,Machine Learning Engineer,No,1,241664,0.32035799303762097,Medium
+7563-AFCC,Charlot,Shoorbrooke,Technology,Machine Learning Engineer,No,0,96942,0.31898819423605906,Low
+4FCD-7D65,Frannie,Dunrige,Technology,Senior Software Engineer,Yes,5,77358,0.3188593598050483,Low
+B347-DA2D,Linus,Darragh,Technology,Analytics Manager,No,1,376853,0.31845736704336153,Low
+EA37-AE5E,Freda,Bartolijn,Sales,Sales Executive,No,4,69678,0.3180934450203011,Low
+0172-B5D2,Ketti,Keighley,Technology,Machine Learning Engineer,No,2,93291,0.318014797749505,Low
+F7B0-E6B2,Tarrance,Reidshaw,Technology,Data Scientist,No,5,63078,0.31713449759214773,Low
+CAD7-01BE,Marlin,Egdell,Sales,Sales Executive,Yes,4,244765,0.31704690747655506,Low
+005C-E0FB,Fin,O'Halleghane,Sales,Sales Executive,No,5,56155,0.3152387186556023,Low
+93FF-A33D,Bart,Jebb,Technology,Machine Learning Engineer,No,0,83064,0.3151433590470914,Low
+81C2-E188,Nada,Finlator,Human Resources,HR Executive,No,1,41958,0.3149142098722077,Low
+242A-4FA0,Nowell,Prettyjohns,Technology,Software Engineer,Yes,6,73825,0.3146331703258993,Low
+C768-BBF8,Carine,Molfino,Technology,Senior Software Engineer,No,1,125751,0.31453681722624255,Low
+BD1B-53A3,Wendall,Dryden,Sales,Sales Executive,Yes,10,128885,0.31384503303489486,Low
+B5C6-A760,Brigitta,Larkins,Technology,Machine Learning Engineer,No,3,76518,0.311866105809745,Low
+619D-D78F,Leesa,Gauford,Technology,Data Scientist,No,2,38138,0.31138973244877777,Low
+9283-E971,Meredith,Hansod,Sales,Sales Executive,Yes,4,250555,0.3095920042211952,Low
+4467-6B8F,Shandeigh,Plott,Technology,Machine Learning Engineer,Yes,5,79324,0.3092553035774226,Low
+7B30-BAC8,Ferdy,Geggus,Technology,Machine Learning Engineer,No,1,366078,0.3084759274722165,Low
+450D-13A9,Arlene,Warstall,Sales,Sales Representative,No,7,28024,0.30772783840989265,Low
+2D25-CAE8,Marcos,Bowkett,Sales,Sales Executive,Yes,3,58992,0.30296565247359925,Low
+CECC-60FF,Elissa,Seide,Technology,Software Engineer,No,6,54379,0.3026902636046838,Low
+A31A-A90C,Aleksandr,Casetti,Technology,Data Scientist,Yes,8,46773,0.30068877371724895,Low
+7B96-B655,Jonah,Chatwood,Technology,Data Scientist,No,3,104807,0.3002952081664527,Low
+E6C8-D659,Orazio,Alejandri,Sales,Sales Executive,No,2,155386,0.3001792944282858,Low
+4F64-A0E2,Baird,Trays,Sales,Sales Executive,Yes,8,288450,0.2991609723124873,Low
+AE9F-5268,Ev,Bravington,Technology,Software Engineer,Yes,2,43072,0.2991140958027468,Low
+38D7-6BB9,Amory,Gaskall,Technology,Analytics Manager,No,0,368010,0.29908124052956475,Low
+D383-714B,Lindsey,Hedley,Technology,Data Scientist,No,5,29449,0.29841236273557925,Low
+CF4C-5525,Charleen,Wigsell,Technology,Software Engineer,No,0,32077,0.2982356812741274,Low
+D9AE-B32C,Leelah,Ludvigsen,Technology,Software Engineer,No,2,28359,0.2979734601988768,Low
+37D7-54B9,Kimberli,Porritt,Sales,Sales Executive,Yes,3,195447,0.29722233477085785,Low
+6576-8773,Ash,Slamaker,Technology,Machine Learning Engineer,No,0,283171,0.29576775173410325,Low
+B122-D3D2,Gigi,Wrack,Technology,Data Scientist,No,5,89366,0.2950424281329715,Low
+90EB-69E4,Devan,Ellice,Technology,Data Scientist,No,4,49543,0.29436747452152284,Low
+F9BA-C7C8,Celina,Pawlata,Technology,Data Scientist,No,2,27347,0.2934817706994142,Low
+F2BA-F63A,Delbert,Holby,Sales,Sales Representative,No,3,33641,0.292722834080797,Low
+449E-0EB7,Dniren,Muddiman,Sales,Sales Executive,No,3,44646,0.29187608188530373,Low
+AD8F-7539,Leta,Possel,Sales,Sales Executive,Yes,7,304858,0.2914900864973388,Low
+8533-B8FA,Ambur,Axton,Technology,Software Engineer,No,1,33488,0.28989927281700495,Low
+1E4A-5810,Eryn,Fern,Technology,Machine Learning Engineer,No,3,222303,0.2890632030024364,Low
+801E-9D0E,Shaw,McCaw,Technology,Software Engineer,No,1,439641,0.2886528105721643,Low
+D7C2-EAA5,Camila,Lergan,Technology,Machine Learning Engineer,No,4,67558,0.28821136583737966,Low
+D4DF-162F,Perla,Vivyan,Technology,Engineering Manager,Yes,2,247730,0.28745496753833455,Low
+E8EF-FA89,Melvin,Bansal,Technology,Machine Learning Engineer,No,3,81974,0.2874269518085534,Low
+8A34-59DF,Camellia,Shelmerdine,Technology,Software Engineer,No,0,35372,0.2867026213967825,Low
+6828-1F30,Filide,Summerlie,Sales,Sales Executive,Yes,3,249505,0.28593447407055783,Low
+72D8-2284,Othelia,Tumber,Technology,Data Scientist,No,2,40701,0.2855423382698059,Low
+0375-2F04,Lani,Raddenbury,Sales,Sales Executive,No,1,51673,0.28528207476758743,Low
+B0C3-E578,Shela,Toseland,Technology,Machine Learning Engineer,No,8,97595,0.28472217010918716,Low
+55FD-42E9,Johnna,Knotton,Technology,Machine Learning Engineer,No,1,293303,0.2838853194052018,Low
+A885-BF42,Donavon,Hallet,Technology,Data Scientist,No,4,32173,0.28366416132499184,Low
+E442-1FEE,Nicoline,Rippon,Technology,Data Scientist,No,5,31698,0.2831176731362694,Low
+B437-FCF8,Nettie,Liley,Technology,Analytics Manager,No,5,221954,0.28255423606321717,Low
+55DC-C0F0,Marysa,Stannislawski,Sales,Sales Executive,No,2,67718,0.2823158454714196,Low
+617A-5092,Arnoldo,Lerer,Technology,Senior Software Engineer,No,1,152771,0.2819845520301217,Low
+A862-3880,Ludvig,Gadman,Technology,Senior Software Engineer,Yes,4,66552,0.2816229542069044,Low
+46C8-1E24,Anjela,Berns,Technology,Machine Learning Engineer,No,2,243869,0.2810589383302573,Low
+7EEF-9A90,Sheryl,Bridell,Sales,Sales Executive,Yes,5,83677,0.2808833067035768,Low
+8DA7-0090,Farica,Fardell,Human Resources,HR Business Partner,Yes,7,445906,0.2802763893868405,Low
+763B-DE6E,Nat,Fettes,Technology,Software Engineer,Yes,5,23041,0.28023919907319295,Low
+3F5B-6277,Katerine,Fredi,Technology,Software Engineer,No,1,23385,0.28015731081161677,Low
+8182-6AE6,Wandis,Needs,Sales,Sales Executive,Yes,2,82357,0.2796739776914229,Low
+86F7-CA91,Katlin,Callar,Sales,Sales Executive,No,1,37035,0.2795413013020677,Low
+DC50-0336,Krystyna,Bartozzi,Technology,Machine Learning Engineer,No,0,272255,0.27886023964337087,Low
+11F9-3526,Carolan,Pigny,Technology,Senior Software Engineer,No,1,264407,0.2788542475721799,Low
+411F-6325,Fabio,Metham,Technology,Data Scientist,No,6,34579,0.27834351531280144,Low
+6413-42F1,Gui,Olivello,Human Resources,HR Executive,No,6,55206,0.27535050243241666,Low
+13FA-3559,Fionna,Wilkison,Sales,Sales Executive,Yes,8,240248,0.2747599480207169,Low
+CA1B-0302,Hestia,Pickin,Human Resources,Recruiter,No,2,26880,0.2737703691461133,Low
+2E7B-43F0,Arnaldo,Balling,Technology,Engineering Manager,Yes,7,148211,0.2734001721574252,Low
+F9C6-39E2,Cassandra,Udden,Sales,Sales Representative,No,8,55880,0.2729981323782258,Low
+7A2A-0600,Axel,McIlhatton,Technology,Software Engineer,No,4,30233,0.2727685445216252,Low
+200B-1979,Jamie,Sarll,Technology,Engineering Manager,No,3,339245,0.2726023365694425,Low
+CC1D-5D73,Tillie,Cregin,Sales,Manager,No,2,254535,0.2716214586191277,Low
+09D2-46BD,Karyl,Ponten,Sales,Sales Executive,Yes,6,92364,0.27136694509025855,Low
+2FC6-7ED5,Deena,Deegan,Technology,Machine Learning Engineer,No,4,303779,0.26945163360329394,Low
+20CA-404E,Kali,Jeppe,Technology,Analytics Manager,No,6,211401,0.26940880509458587,Low
+8A18-9075,Phyllys,Newham,Technology,Analytics Manager,No,1,362540,0.26912493817972866,Low
+65C9-0885,Kain,Libero,Technology,Senior Software Engineer,No,4,121373,0.2691120042555454,Low
+1C57-5F2A,Persis,Vineall,Technology,Software Engineer,No,7,33606,0.2686466398823819,Low
+DBF0-2EA3,Kaitlyn,Ernshaw,Technology,Senior Software Engineer,Yes,6,56302,0.26816318361609076,Low
+EE7E-F5AC,Nonna,Bagnold,Sales,Sales Representative,No,4,27185,0.26799266028551894,Low
+3261-373A,Dorey,Arpur,Technology,Senior Software Engineer,Yes,6,99203,0.2676982924656145,Low
+D3EB-610D,Bo,Cullabine,Technology,Data Scientist,Yes,6,67447,0.2670527031440216,Low
+3C73-12A0,Andee,Kenen,Technology,Senior Software Engineer,No,2,70766,0.266788778735008,Low
+D1C6-25BE,Shadow,O'Curneen,Technology,Software Engineer,No,1,43961,0.26657075203858827,Low
+5F06-D3F6,Calv,Pearcehouse,Technology,Machine Learning Engineer,Yes,4,193347,0.26593294488276253,Low
+CDC1-C7CA,Jobyna,Keeler,Sales,Sales Executive,No,7,102569,0.26508309276248204,Low
+10C9-925C,Mechelle,Kyte,Technology,Senior Software Engineer,No,1,66266,0.2644769172428186,Low
+533B-938D,Morris,Bente,Sales,Sales Executive,No,7,157549,0.26406524654387453,Low
+3044-EB49,Rolando,Pioch,Sales,Sales Executive,Yes,3,100314,0.26398283433497693,Low
+61F3-DE78,Dehlia,Fullerton,Technology,Data Scientist,No,2,23632,0.2636034192140822,Low
+8640-414A,Rivkah,Siderfin,Technology,Engineering Manager,No,2,390142,0.26281242611568145,Low
+E267-D788,Tristan,Albro,Technology,Senior Software Engineer,No,2,73389,0.26239603986208154,Low
+4A39-E8E6,Hernando,Larkings,Technology,Engineering Manager,No,8,311475,0.26117374410679917,Low
+4304-4B4E,Lonni,McConnel,Sales,Sales Executive,No,3,163950,0.260675249134058,Low
+F60C-4888,Erin,Pickavance,Technology,Data Scientist,Yes,8,51050,0.2604472952521326,Low
+EC4D-D0F3,Camilla,Caistor,Human Resources,HR Executive,No,2,96807,0.259881055785368,Low
+C14B-814C,Roby,Wintringham,Sales,Sales Executive,No,1,214707,0.259816386975713,Low
+55B1-3712,Katine,Fielder,Technology,Data Scientist,Yes,6,22162,0.25970574794037854,Low
+C62F-44EF,Valeda,Napier,Human Resources,HR Business Partner,No,3,349233,0.2587811347572502,Low
+B90D-4BEF,Nancey,Noades,Technology,Engineering Manager,Yes,5,388605,0.2584837432281332,Low
+50FB-5702,Betty,Greetland,Sales,Sales Executive,No,1,186215,0.258272001823592,Low
+7985-EB3D,Mathew,O'Dougherty,Technology,Data Scientist,No,1,52260,0.257722255356835,Low
+1E61-B76A,Wilie,Northfield,Technology,Data Scientist,No,6,39048,0.25720647589605294,Low
+0697-ADC3,Robert,Muffitt,Technology,Software Engineer,Yes,8,45942,0.25682002223453454,Low
+6CC9-81FC,Anatollo,Dake,Technology,Data Scientist,No,4,33086,0.2566220801639632,Low
+C330-DAF4,Lonni,Lelievre,Sales,Sales Executive,Yes,10,100710,0.25648746660814653,Low
+17AE-E715,Norbie,Mosdill,Technology,Analytics Manager,Yes,8,547204,0.2563210671947314,Low
+84D8-1A04,Adara,Sleeford,Sales,Sales Executive,No,3,48432,0.25610419805268664,Low
+054A-0B94,Temp,Weyland,Technology,Data Scientist,No,1,26702,0.2560417149344856,Low
+9723-FED9,Charyl,Bartaletti,Technology,Data Scientist,No,4,41555,0.25571431486597934,Low
+B340-5AD2,Denys,Agastina,Sales,Sales Executive,Yes,8,61117,0.25558129963315324,Low
+0AF4-EC15,Gwenore,Bernucci,Sales,Sales Executive,No,4,91915,0.2552474590480004,Low
+2B7A-9C73,Bryanty,Wickersley,Technology,Machine Learning Engineer,Yes,9,123619,0.2551109305936739,Low
+7DA1-A202,Gene,Sends,Technology,Data Scientist,No,4,28539,0.25467029236403216,Low
+ABC2-0036,Gerta,Littlewood,Technology,Data Scientist,No,4,101408,0.2535529754289653,Low
+6B20-FFDF,Cloris,Orgee,Sales,Sales Executive,Yes,6,151986,0.25329831191578434,Low
+6B5B-8080,Maxie,Housego,Technology,Software Engineer,No,3,35885,0.2530204984534027,Low
+2937-EB65,Jarred,Stoddard,Sales,Sales Executive,No,4,116132,0.252743201718148,Low
+8CC3-0C6A,Vin,Gricewood,Sales,Sales Executive,No,4,125759,0.25245705449485695,Low
+36A3-F0A5,Hirsch,Broadnicke,Technology,Senior Software Engineer,No,2,79724,0.25234001327868133,Low
+E55D-FCA0,Emlynne,Spight,Sales,Sales Representative,No,3,42066,0.2513675487126174,Low
+EB4F-4D97,Lynnelle,Peizer,Technology,Software Engineer,Yes,7,43438,0.24918485970587984,Low
+63D2-F412,Bab,Antonelli,Sales,Sales Executive,Yes,5,58631,0.2488229596469702,Low
+A76C-AEB3,Oren,Milella,Technology,Machine Learning Engineer,Yes,7,145905,0.2483728979506142,Low
+E324-1C33,Sybyl,Stevings,Sales,Sales Executive,No,9,114713,0.24800790929585698,Low
+6FA6-DBB9,Darya,Itzkovsky,Sales,Sales Executive,No,1,260021,0.2479466150107207,Low
+2E25-987F,Roseann,Blueman,Technology,Software Engineer,No,3,30390,0.2467722054984312,Low
+3653-D544,Adria,Smurfit,Sales,Sales Executive,No,4,91332,0.24667944107123788,Low
+7816-BF57,Noak,Pointing,Sales,Sales Executive,Yes,8,92483,0.24667378818057145,Low
+2ED2-2CEC,Kendricks,Durtnell,Technology,Senior Software Engineer,Yes,8,102708,0.24666308919238072,Low
+CC88-AE14,Barbi,Wilsher,Technology,Machine Learning Engineer,Yes,6,84770,0.24661607889642587,Low
+2BD8-20A6,Berna,Patnelli,Technology,Engineering Manager,Yes,5,310285,0.24627138938574114,Low
+0742-C802,Glennis,Miquelet,Technology,Senior Software Engineer,Yes,3,66110,0.24394853686875845,Low
+D933-AAC4,Tann,Learmouth,Technology,Engineering Manager,No,3,213191,0.24372764324539606,Low
+CE3C-15A7,Flori,Ballham,Technology,Data Scientist,No,0,58262,0.24330824052932556,Low
+468A-E249,Ninon,Leathwood,Technology,Engineering Manager,No,7,206137,0.2432124676185316,Low
+8EF9-CECD,Mendy,Hounsom,Technology,Data Scientist,No,3,28704,0.24259796793867294,Low
+B3AF-7E58,Elvira,Ianelli,Human Resources,Recruiter,Yes,10,54132,0.2424025395494611,Low
+5795-08D3,Staffard,Ramard,Technology,Machine Learning Engineer,No,2,56541,0.24210264328910228,Low
+3992-22AD,Kristal,le Keux,Sales,Sales Executive,No,5,48917,0.24163678567255203,Low
+4A0E-3728,Nancy,Summerton,Human Resources,HR Executive,No,3,152909,0.24054243297941624,Low
+E2A0-930A,Federica,Killiner,Sales,Sales Executive,No,2,49374,0.24044171491488828,Low
+47C9-BD11,Conrad,Soule,Technology,Senior Software Engineer,No,2,199718,0.2403824617198816,Low
+6C7E-91CB,Jamie,Blazejewski,Sales,Sales Executive,No,2,95591,0.23958005485862777,Low
+9071-14B2,Griffie,Bugge,Technology,Machine Learning Engineer,No,3,157676,0.23918976052010293,Low
+9591-C955,Kaine,Haukey,Technology,Software Engineer,Yes,4,65838,0.23896302536285804,Low
+16B6-9C29,Claribel,Hebron,Sales,Sales Executive,No,5,62868,0.23858332213246747,Low
+5F95-70A3,Shalna,Ibotson,Technology,Software Engineer,No,1,60515,0.23851749901893096,Low
+9AAD-D3C1,Annie,Jablonski,Sales,Sales Executive,Yes,10,106610,0.23753531630311944,Low
+26DF-1241,Hebert,Drewes,Sales,Sales Representative,No,4,30477,0.23691776748380433,Low
+ADB8-7B07,Oona,Offer,Technology,Senior Software Engineer,No,1,221827,0.23641207614126528,Low
+5839-7AE2,Maxwell,Labrone,Technology,Senior Software Engineer,Yes,4,175342,0.2359620837581885,Low
+DC3D-9231,Annabell,Pasticznyk,Technology,Machine Learning Engineer,No,0,44770,0.23547055264552255,Low
+ED6C-4287,Bette,Veevers,Technology,Senior Software Engineer,No,1,88122,0.23528387775838144,Low
+30CB-BCD0,Saraann,Justice,Technology,Data Scientist,Yes,8,90187,0.23518348518169518,Low
+8822-B9C5,Amity,Kalisz,Technology,Machine Learning Engineer,Yes,10,197592,0.23399693878828184,Low
+93B1-6510,Giraldo,Matyashev,Technology,Data Scientist,No,7,52930,0.23302770156727376,Low
+C0BE-FED0,Bertram,Doleman,Sales,Sales Representative,Yes,10,63455,0.2304774141974043,Low
+8A5B-3D6E,Konstanze,Scrammage,Sales,Sales Executive,Yes,6,105383,0.23039625702142516,Low
+05F0-6F7B,Ashlee,Mc Combe,Technology,Data Scientist,No,5,100818,0.2303337842278566,Low
+BBEF-AC35,Ros,Dines,Sales,Sales Executive,No,1,60769,0.23008729797057556,Low
+D712-9E1C,Audi,Pibworth,Sales,Sales Executive,No,5,85238,0.22986594872221264,Low
+BFAF-1ED1,Georges,Hinstridge,Technology,Data Scientist,No,4,67538,0.22943175138750058,Low
+939F-2461,Grantham,Sandercock,Technology,Senior Software Engineer,No,2,101210,0.22863869688350724,Low
+1D35-190A,Carena,Devita,Human Resources,HR Executive,Yes,9,132563,0.22817144825791388,Low
+F72A-48DD,Ryley,Piche,Technology,Data Scientist,No,3,27360,0.22664506983943972,Low
+AB4A-E71A,Theodor,Smaleman,Sales,Manager,Yes,9,429939,0.22647637905148368,Low
+22FF-9076,Eleanore,Attenbrough,Sales,Sales Executive,No,6,173994,0.22621774218233562,Low
+BEE2-8052,Letta,Mattea,Technology,Software Engineer,No,5,74096,0.22608650281926487,Low
+4C62-5BE8,Cristine,Lambdon,Technology,Software Engineer,Yes,9,87879,0.22592490800151438,Low
+3DBF-E552,Stavro,Aird,Human Resources,HR Manager,No,1,509261,0.2258533167075755,Low
+E480-FF03,Rod,Durston,Technology,Senior Software Engineer,No,3,68629,0.2257296387194672,Low
+E9B9-3944,Tobit,Lowry,Technology,Data Scientist,No,10,47461,0.22544684497069623,Low
+C22D-CE5F,Dorry,Tiddy,Sales,Sales Executive,No,8,189256,0.2235104101312715,Low
+DD1E-583D,Ashton,Lauga,Human Resources,Recruiter,No,5,29428,0.22344834039200337,Low
+97F7-5710,Jordan,Kuschke,Technology,Engineering Manager,Yes,4,199034,0.22309155626087218,Low
+39FC-7149,Kathye,Balden,Technology,Software Engineer,No,7,31450,0.22308774282197585,Low
+D75C-3E43,Clint,Widdicombe,Technology,Engineering Manager,Yes,5,204154,0.22300902950583146,Low
+B8C3-5E0A,Joyous,Muggleston,Technology,Data Scientist,No,5,26414,0.22284706975703233,Low
+6BE1-09FB,Dino,Bragge,Sales,Sales Executive,No,4,95643,0.2227123211086398,Low
+5642-6F1E,Lisette,Govett,Sales,Sales Executive,No,5,65194,0.22260242411996092,Low
+CD4D-7BBA,Cristian,Massy,Technology,Software Engineer,Yes,9,155786,0.22203610435684443,Low
+FD3F-5255,Quintilla,Wyllt,Technology,Data Scientist,Yes,10,64795,0.22185595661674803,Low
+78C8-02B8,Josepha,Revey,Technology,Software Engineer,No,3,24208,0.22174677251739713,Low
+9756-3EAB,Haley,Veld,Technology,Software Engineer,No,3,27097,0.22157101978681074,Low
+0E85-1FC5,Pet,Dow,Technology,Senior Software Engineer,No,2,127182,0.22133301971545877,Low
+1D74-2661,Renaud,Gigg,Technology,Software Engineer,No,3,43009,0.22069172776483298,Low
+A42A-4000,Rusty,Rishbrook,Sales,Sales Executive,No,3,94417,0.22057686657579761,Low
+69EC-7B13,Mariska,Iashvili,Sales,Sales Representative,No,7,62496,0.22049383537978218,Low
+462E-03DF,Muffin,Ellcome,Technology,Software Engineer,Yes,10,90264,0.22045012576278677,Low
+6987-6124,Virgil,Lippini,Technology,Engineering Manager,No,6,182961,0.22040153328414117,Low
+9A9B-630B,Nikolaus,Grimmer,Technology,Machine Learning Engineer,No,2,57285,0.21955476276366592,Low
+16FB-8835,Albina,Baston,Technology,Engineering Manager,Yes,9,514945,0.2194599252395695,Low
+0DC1-7EE4,Juliette,Nissle,Technology,Senior Software Engineer,Yes,5,68762,0.21927992039623923,Low
+37DA-C03F,Wanids,Riggert,Technology,Software Engineer,No,1,54502,0.21923400430825082,Low
+473C-EA4E,Myron,Millard,Technology,Engineering Manager,No,5,246505,0.21903461425803208,Low
+ACA5-348E,Theodoric,Mateo,Technology,Software Engineer,No,3,26158,0.21881359502955922,Low
+6227-9D9E,Malina,Chivrall,Human Resources,HR Manager,Yes,7,315071,0.2186895590440807,Low
+95E0-CCA0,Berti,Laurand,Technology,Software Engineer,No,3,32313,0.218404067924591,Low
+BBE1-D4A5,Fransisco,Minerdo,Technology,Software Engineer,No,5,33202,0.2182611578223564,Low
+4B7E-9DE5,Tanner,Syplus,Technology,Software Engineer,No,1,25060,0.2178789737335473,Low
+F1BD-033D,Robb,McGeechan,Technology,Software Engineer,Yes,6,46362,0.2175456153691576,Low
+F546-D965,Candice,Libreros,Sales,Sales Executive,No,3,88382,0.21684280518880406,Low
+DCA7-D382,Tynan,Penhall,Technology,Data Scientist,No,4,54371,0.21627316679729647,Low
+B2D6-A355,Dennis,Whopples,Technology,Analytics Manager,Yes,8,361616,0.21515839283251992,Low
+B56D-46CE,Caria,Ingerman,Sales,Sales Executive,No,3,220472,0.21278961297259308,Low
+8583-9174,Mimi,Mawditt,Technology,Software Engineer,Yes,9,100717,0.21254986211888474,Low
+2B5B-7A52,Matti,Liversley,Sales,Sales Executive,Yes,3,45518,0.21211295129940802,Low
+4DDB-A84D,Nevins,Quick,Sales,Sales Executive,No,4,325452,0.21204386626093177,Low
+0626-7020,Ketti,Carney,Technology,Senior Software Engineer,Yes,5,126527,0.2113698860318655,Low
+C579-11D1,Benjie,Grosvenor,Technology,Data Scientist,No,2,22488,0.21127628550540262,Low
+9BE8-2C44,Bail,Elsworth,Sales,Sales Executive,No,4,72758,0.2112104141766512,Low
+2B70-5A31,Justinian,Ladell,Technology,Software Engineer,No,5,44082,0.21016478417100928,Low
+4D95-ECAD,Daffy,Borlease,Technology,Data Scientist,No,3,47294,0.20987861803016833,Low
+D565-284D,Bessie,Bellson,Sales,Sales Executive,No,10,65626,0.2098724409886607,Low
+C95B-FE97,Ira,Rivelon,Technology,Data Scientist,No,3,58274,0.20961115065100633,Low
+0C6D-2825,Tann,Lettley,Technology,Software Engineer,Yes,3,37164,0.20789948605347233,Low
+1158-9E23,Delly,Costerd,Technology,Machine Learning Engineer,No,3,235812,0.20739064793521686,Low
+0B9A-B6DE,Mikol,Ortner,Technology,Machine Learning Engineer,No,1,60077,0.20730787054109878,Low
+66D5-3142,Rivi,Salkild,Technology,Data Scientist,No,3,175692,0.20666387509965567,Low
+5AD2-3B02,Bourke,Laird-Craig,Technology,Senior Software Engineer,No,2,67200,0.20617996540087002,Low
+0BAF-7454,Ninnette,Braganza,Technology,Software Engineer,No,5,37530,0.20574186476821318,Low
+819A-2C9C,Hillary,Atchly,Technology,Data Scientist,Yes,9,138989,0.20568543039818668,Low
+4294-03D1,Lettie,D'Emanuele,Sales,Manager,No,6,513262,0.2054528149110536,Low
+AC19-7EE7,Aube,Bassill,Sales,Sales Executive,Yes,7,86485,0.20542285720434067,Low
+6A67-EC2C,Fionnula,Charsley,Sales,Sales Executive,No,5,37626,0.20426229214845681,Low
+ADA1-966E,Christian,Tinson,Technology,Engineering Manager,Yes,4,304343,0.20338085042460233,Low
+1B4A-5D80,April,Carstairs,Technology,Analytics Manager,Yes,6,107863,0.20279529332984944,Low
+2962-039F,Darice,Excell,Technology,Data Scientist,Yes,10,133616,0.20267646838876835,Low
+2250-86C5,Desmond,O'Fallone,Sales,Sales Executive,Yes,8,119592,0.20245230734694586,Low
+9385-321B,Marcille,Tweedy,Sales,Sales Executive,No,3,107634,0.2022683962176524,Low
+354B-3BC6,Luci,Penburton,Technology,Software Engineer,No,3,67900,0.20079393711078417,Low
+8BAB-B4A6,Torey,Abram,Sales,Manager,Yes,10,340229,0.20007851409979044,Low
+5381-86E4,Walker,Tribble,Technology,Senior Software Engineer,No,4,57054,0.19964683514015075,Low
+D4BE-786C,Hurleigh,Pashenkov,Sales,Sales Executive,No,4,128634,0.19958464974027598,Low
+B375-26A9,Teressa,Attewell,Human Resources,HR Executive,No,4,41745,0.19951902560824541,Low
+8462-E88A,Renault,Dobbyn,Human Resources,HR Business Partner,No,5,190466,0.19849147310861615,Low
+ABB5-0B95,Thomasine,Odell,Technology,Data Scientist,No,7,112175,0.1984894235478627,Low
+6F3E-2A75,Ruby,Gurrado,Sales,Sales Executive,No,9,110839,0.1980075365002202,Low
+FB6A-3F11,Ophelia,Cosby,Technology,Data Scientist,No,4,34193,0.19756507211096558,Low
+F126-8059,Wally,Dowse,Sales,Sales Executive,No,2,53590,0.19747147167506252,Low
+9825-45EF,Godfrey,Reynoollds,Sales,Sales Representative,No,9,56937,0.197084558168161,Low
+BD33-DB2F,Hashim,Stolze,Technology,Machine Learning Engineer,No,2,63747,0.1970795002815543,Low
+9D7B-9B37,Eleanor,Hillen,Sales,Sales Executive,Yes,10,194964,0.19523247462360552,Low
+AD1C-2AC5,Phylys,Twede,Technology,Data Scientist,No,4,38169,0.19512191996285375,Low
+E9D9-787A,Lyn,Walczynski,Technology,Senior Software Engineer,Yes,5,207687,0.1946145817657733,Low
+BBB4-89C7,Ilene,Moffat,Technology,Senior Software Engineer,Yes,4,90418,0.1943899571103465,Low
+A896-CDE2,Wrennie,Quinton,Technology,Software Engineer,Yes,7,28317,0.19428089435172027,Low
+5609-8585,Matthieu,Oulet,Sales,Sales Executive,No,5,64277,0.1942316451800912,Low
+B967-D6D3,Kimmy,O'Logan,Technology,Data Scientist,No,6,26919,0.1939249330419454,Low
+4D7E-BDA4,Asher,Esson,Sales,Sales Representative,No,8,46740,0.19371204958319296,Low
+B8A5-07A1,Ainsley,Norheny,Technology,Data Scientist,No,6,33554,0.19364950095106043,Low
+05CD-292D,Buddie,Desforges,Technology,Software Engineer,No,4,54501,0.19284723032022522,Low
+AE73-B863,Jeffry,Wastling,Sales,Sales Executive,No,3,208435,0.1920982205334454,Low
+3F19-FC5A,Hy,Trevance,Sales,Sales Executive,Yes,10,182764,0.1916623009312133,Low
+A072-D80B,Corbett,Weippert,Sales,Sales Executive,No,2,81294,0.1914259136414521,Low
+E676-215C,Fiorenze,Arcase,Sales,Sales Executive,No,3,69402,0.1911997597133543,Low
+E81C-A653,Letta,Leyban,Sales,Sales Executive,No,6,129366,0.19091589900365097,Low
+D24B-5AC8,Horatio,Chaffen,Technology,Data Scientist,No,5,38022,0.19073847946600922,Low
+4236-4F51,Nico,Playden,Technology,Data Scientist,No,3,57118,0.190678774762942,Low
+7EF0-2BF4,Ulrike,Seakes,Sales,Manager,No,3,267834,0.18999704413718724,Low
+49B2-0364,Husain,Frizzell,Sales,Sales Representative,No,10,70487,0.18975317575389292,Low
+E071-137E,Isacco,Halden,Sales,Sales Representative,No,2,63234,0.18949074940971855,Low
+B312-7192,Carolynn,Gilby,Sales,Sales Executive,No,8,89351,0.18934705829062679,Low
+F20A-F424,Basia,Goodswen,Technology,Data Scientist,No,6,27550,0.1887092444369009,Low
+2BCE-F73C,Mort,Alliston,Sales,Sales Executive,No,4,68046,0.18714977873585653,Low
+C0B9-E4C1,Illa,MacPherson,Technology,Machine Learning Engineer,Yes,5,80779,0.1861187806979042,Low
+DE7D-7757,Linea,Clifft,Technology,Data Scientist,No,3,25425,0.18595039176861344,Low
+D061-5CAD,Bengt,Smythin,Technology,Software Engineer,No,3,31386,0.18573504100599744,Low
+0DBC-596E,Dita,Perch,Technology,Data Scientist,Yes,9,92634,0.1854931897707991,Low
+DE9A-5E67,Mirabel,Scotter,Technology,Engineering Manager,No,2,307688,0.18491790320048665,Low
+6B7D-82DB,Niko,Purvess,Technology,Analytics Manager,No,2,465219,0.18431156635378315,Low
+C7C8-43D9,Rebecka,Leat,Technology,Data Scientist,No,6,24571,0.18365644796374384,Low
+6965-C170,Joya,Hefford,Sales,Manager,Yes,9,354336,0.18343936552812376,Low
+2407-5A4E,Butch,Quinby,Technology,Data Scientist,No,8,38849,0.1833892614096477,Low
+76FD-F574,Chucho,Herries,Technology,Machine Learning Engineer,No,1,286432,0.18278285959807633,Low
+8892-77D8,Rodrique,Rohlfing,Technology,Engineering Manager,Yes,3,519361,0.1824134496426996,Low
+A71E-A9DC,Greta,Turneux,Sales,Sales Executive,No,9,253719,0.18211717438273614,Low
+6A0D-9C4D,Sarge,Dikels,Technology,Machine Learning Engineer,Yes,8,265922,0.18197186575713584,Low
+3120-B11F,Allister,Noads,Technology,Senior Software Engineer,No,7,140538,0.1818674786350975,Low
+63B8-CCC0,Rafaela,Hadigate,Technology,Data Scientist,No,6,37053,0.181226309696815,Low
+0B72-0EE6,Noll,Antoniottii,Technology,Senior Software Engineer,No,6,70849,0.18019053055129267,Low
+9624-0464,Lura,Hedin,Technology,Engineering Manager,No,3,393420,0.17952320455089665,Low
+D6A7-EF72,Kalie,Swancott,Human Resources,Recruiter,No,9,70703,0.17829432584646235,Low
+F33A-9C7F,Paloma,Thornton,Technology,Analytics Manager,No,1,392379,0.17738769970235876,Low
+566A-FC64,Loria,Pursey,Sales,Manager,No,6,255718,0.17716278402273786,Low
+BAB4-3AC8,Trudey,Doulton,Technology,Software Engineer,No,6,44146,0.17690117401876124,Low
+E8D3-CABA,Georg,Nunnery,Technology,Data Scientist,No,2,35654,0.17668696115633195,Low
+FAD6-EAA3,Cyrill,Cowle,Technology,Machine Learning Engineer,Yes,3,47046,0.17642797411238448,Low
+6C86-3DC0,Benton,Irdale,Technology,Senior Software Engineer,Yes,8,149482,0.1761265755575701,Low
+132B-F2B2,Erica,Dracksford,Technology,Software Engineer,Yes,10,59086,0.17570915253409808,Low
+0868-097F,Modesty,Kingescot,Technology,Engineering Manager,No,9,267009,0.17560539862255797,Low
+72A2-1105,Mollee,Hartop,Sales,Sales Executive,No,4,60699,0.17514364323052414,Low
+B3A4-91F0,Dud,Durdan,Technology,Senior Software Engineer,No,2,68820,0.1748901698525591,Low
+0322-D46B,Nikolas,Leslie,Sales,Sales Executive,No,10,105748,0.17445378496417113,Low
+EEA0-C109,Silvan,Bratcher,Sales,Sales Executive,No,7,56892,0.1744289955777562,Low
+FA48-B743,Jorie,Ockland,Technology,Data Scientist,No,3,64887,0.17442267235634254,Low
+79C5-FE9D,Kerstin,Sponton,Technology,Machine Learning Engineer,Yes,7,140377,0.17349009886731193,Low
+CE90-763C,Carly,Mushawe,Technology,Data Scientist,No,7,31672,0.17348743828451102,Low
+1E61-70EC,Addison,Elfe,Technology,Software Engineer,Yes,10,56608,0.17338752925379436,Low
+9412-7AA6,Edith,Middis,Technology,Data Scientist,No,7,45438,0.172738574878471,Low
+0CF8-1EBD,Franciska,Cubbin,Technology,Data Scientist,No,7,87704,0.17261052765144438,Low
+AFE1-76D3,Keelby,Pariss,Technology,Software Engineer,No,3,31624,0.1717927303217201,Low
+0FEB-B474,Morten,Ridgley,Sales,Sales Executive,No,2,223619,0.17172754546725572,Low
+B70F-B17D,Ragnar,Grandisson,Technology,Senior Software Engineer,No,1,211375,0.17159327666924892,Low
+4E65-CCD0,Billie,Sanday,Technology,Senior Software Engineer,Yes,7,54746,0.1709418283847992,Low
+7B47-C915,Grayce,Caesar,Sales,Sales Executive,No,8,195502,0.17062547375119658,Low
+40A9-8EB0,Joannes,McFadden,Technology,Software Engineer,Yes,10,90017,0.17062327296453575,Low
+6BAB-8D77,Josh,Tomczykowski,Technology,Analytics Manager,No,3,405965,0.17032005511766193,Low
+7805-8A7C,Agna,Grinnov,Technology,Engineering Manager,No,4,337046,0.17014412769393158,Low
+FEEC-A663,Cher,Molian,Technology,Software Engineer,No,7,48442,0.16985853312314325,Low
+8EA4-9179,Cristian,Dignum,Technology,Data Scientist,No,7,24626,0.1693983689594234,Low
+7F24-55A3,Boyce,Heditch,Technology,Machine Learning Engineer,No,2,80236,0.16915719030162182,Low
+46D6-CA7A,Vanya,Gittoes,Technology,Senior Software Engineer,No,6,75275,0.16908935914543594,Low
+3E3B-681D,Franz,Brighouse,Technology,Data Scientist,No,3,24518,0.16871198550994845,Low
+5639-70C0,Trudi,Evens,Human Resources,HR Manager,No,4,509940,0.16802130845793659,Low
+C1C6-F683,Ignacius,Kelberman,Technology,Software Engineer,Yes,9,92613,0.16780367008376026,Low
+63E0-439B,Kirbee,Pawelek,Technology,Software Engineer,No,2,31072,0.1674942773126127,Low
+7E76-154C,Lorrayne,Pinnington,Technology,Machine Learning Engineer,No,4,75250,0.1671982740909597,Low
+7F5B-92AD,Urbano,Hinckes,Technology,Senior Software Engineer,No,3,105702,0.1670170898180164,Low
+AE33-DDE7,Pablo,Kerin,Technology,Senior Software Engineer,No,6,85412,0.1666406030502075,Low
+991F-BAF4,Leonelle,Frost,Technology,Analytics Manager,No,2,350024,0.1650952360013166,Low
+ED5D-E9D8,Leigh,Parker,Sales,Sales Representative,No,8,52528,0.16502911660199057,Low
+18CE-8F30,Wendy,Bootman,Sales,Manager,No,3,330940,0.16494926708876181,Low
+DBF5-E57D,Freeland,Chalcot,Technology,Analytics Manager,No,4,303446,0.16449618200167004,Low
+A807-DE5D,Bobbye,Alexandrescu,Technology,Data Scientist,No,8,61915,0.16440048239766733,Low
+6543-091E,Balduin,Vonasek,Technology,Senior Software Engineer,No,3,58717,0.16426577052969585,Low
+6542-3E93,Kelley,Yakovl,Technology,Machine Learning Engineer,No,4,57765,0.1635611863990837,Low
+205B-4D34,Cris,Jeram,Human Resources,HR Executive,No,8,79990,0.16213147181737078,Low
+C025-B8B6,Valentine,Beddin,Sales,Sales Executive,No,8,126073,0.16146581280332575,Low
+0C37-B7CF,Maximilien,Bodimeade,Technology,Senior Software Engineer,No,3,68743,0.16090854684271627,Low
+FF14-A43E,Koenraad,Nannizzi,Technology,Data Scientist,No,10,40786,0.15937195618721894,Low
+1C86-C072,Janifer,Ancliffe,Technology,Engineering Manager,No,1,301332,0.1586958407470213,Low
+EE04-1533,Doralynne,Giacoboni,Sales,Sales Representative,No,9,46684,0.15844956654403372,Low
+801C-89BF,Maren,Tizard,Technology,Data Scientist,No,6,46151,0.1583786913373367,Low
+C560-23D6,Chiquita,Le Marchant,Technology,Software Engineer,No,3,45995,0.15811176775822466,Low
+5C61-8F3A,Dyana,Gallie,Technology,Data Scientist,Yes,10,127432,0.15809159705263912,Low
+437C-4AD0,Cosmo,Viney,Technology,Analytics Manager,No,2,260835,0.15806564872076942,Low
+F1A8-7140,Robinet,Nation,Technology,Machine Learning Engineer,No,3,121470,0.1576870007355625,Low
+3EDA-3BDE,Raynard,Revie,Technology,Engineering Manager,No,3,371727,0.15744964283080878,Low
+BB09-BF7F,Susanne,Kelso,Sales,Sales Executive,No,7,57102,0.15729586003341056,Low
+5634-9D10,Estelle,Chung,Technology,Software Engineer,No,4,42656,0.1572949624820387,Low
+FC24-43F6,Stevana,Djorvic,Technology,Data Scientist,No,5,34805,0.15710330810128956,Low
+C2BF-D441,Helen-elizabeth,Randall,Technology,Analytics Manager,No,3,350101,0.15660926948132659,Low
+9DB1-8C59,Thebault,Bitterton,Technology,Software Engineer,No,8,48994,0.1562829238058192,Low
+4971-33F9,Fremont,Ackenson,Technology,Senior Software Engineer,No,5,184411,0.15594055647486693,Low
+A859-9A84,Guthrie,Blunt,Technology,Data Scientist,No,3,31426,0.15575608064262783,Low
+7378-5351,Alika,Karlik,Technology,Engineering Manager,Yes,8,243863,0.15523516511373447,Low
+A89C-9A1E,Seline,Hanlin,Technology,Data Scientist,No,2,56422,0.15480073059126284,Low
+4938-402A,Gherardo,Stratiff,Sales,Manager,No,4,135407,0.15471226619202177,Low
+6F50-08B6,Mick,Tomaschke,Sales,Sales Executive,No,7,57030,0.1543753573676559,Low
+1DC4-97CF,Karee,Cristofvao,Sales,Sales Executive,No,4,167051,0.1539455828731848,Low
+11AE-3E4D,Sheffie,Tonkin,Sales,Manager,Yes,10,300299,0.1536514308875964,Low
+6376-F58F,Ashil,Kenwrick,Technology,Senior Software Engineer,No,4,73653,0.15356972965323928,Low
+68D1-F434,Alick,Heasley,Technology,Engineering Manager,No,2,314668,0.1534895048745167,Low
+E73A-F20A,Antonino,Woodhams,Technology,Machine Learning Engineer,No,5,200350,0.15319720479468557,Low
+19C3-DAE4,Cristiano,Brugger,Technology,Data Scientist,No,8,53336,0.1531695343326476,Low
+211E-BC82,Britt,Ritchley,Technology,Software Engineer,No,9,47148,0.15289825208686922,Low
+8F38-A4DD,Rosemonde,Brimble,Technology,Software Engineer,No,6,27369,0.15289479946521506,Low
+4CD7-B91C,Jaime,Luca,Technology,Machine Learning Engineer,No,3,71698,0.15275522644616138,Low
+36E1-3DDF,Connie,Widocks,Technology,Software Engineer,No,5,34657,0.1525301464456132,Low
+41EC-F2AA,Antoinette,Dreamer,Technology,Data Scientist,No,7,56966,0.15221946381057244,Low
+4673-EBEC,Ollie,Chellam,Sales,Sales Executive,No,7,78735,0.15196779641086938,Low
+BFF3-AADC,Collen,Sedman,Human Resources,Recruiter,No,10,55682,0.15190226084308478,Low
+7D2D-3831,Davon,Swetland,Technology,Data Scientist,No,5,37742,0.15138672340511555,Low
+7F91-C628,Bertie,Suthren,Technology,Data Scientist,No,9,43358,0.1507676422981681,Low
+920B-7B40,Berkly,Bellson,Technology,Software Engineer,Yes,7,52390,0.15026787551789733,Low
+1D87-3372,Cynthea,Manilove,Technology,Engineering Manager,No,5,323488,0.14963832204370642,Low
+5395-75A1,Ludwig,Ferrara,Sales,Sales Executive,No,6,61238,0.1494983169004677,Low
+9671-222C,Akim,Garfit,Technology,Software Engineer,No,2,21344,0.14925852811843293,Low
+E927-46D7,Shandeigh,Lindores,Technology,Data Scientist,No,3,28989,0.14890203739682875,Low
+F58A-302D,Travers,Outhwaite,Sales,Manager,No,6,290774,0.14873069008262962,Low
+D871-1F74,Beitris,Davers,Technology,Data Scientist,No,8,60759,0.14792042070228853,Low
+07AF-3631,Ignazio,Bendixen,Sales,Sales Executive,Yes,6,149519,0.14791152282963912,Low
+CF8D-7379,Tim,Spinley,Technology,Engineering Manager,Yes,9,365504,0.14780595473214506,Low
+A2B5-823F,Adrian,Westhead,Technology,Machine Learning Engineer,Yes,9,257978,0.1465689558867974,Low
+FBED-F86B,Karylin,Aphale,Technology,Software Engineer,No,8,72057,0.14587842979301374,Low
+05DA-5423,Moira,Forsey,Technology,Software Engineer,No,6,34630,0.14541350908970177,Low
+DAE0-B44F,Karlotta,Hackwell,Sales,Sales Executive,No,6,133274,0.1451513481882491,Low
+B1BC-0011,Rea,Legister,Technology,Data Scientist,No,4,36098,0.14483034812130835,Low
+D29C-A21F,Ebenezer,Bontein,Technology,Software Engineer,No,5,22525,0.14437301501717217,Low
+DF71-97FB,Carlyle,Tinghill,Technology,Data Scientist,No,8,62756,0.1441614935119904,Low
+1FAC-768D,Elton,Hyrons,Technology,Software Engineer,No,3,61230,0.1441427968533072,Low
+08AC-30AB,Wolf,Sainsbury,Technology,Analytics Manager,No,1,232658,0.14381964357018867,Low
+A161-29FC,Teriann,Clampett,Technology,Software Engineer,No,4,21649,0.14346586423256485,Low
+7A8C-2DD3,Harley,Dootson,Sales,Sales Executive,No,9,160352,0.1434225200372726,Low
+29F6-C6CA,Micky,Beville,Sales,Sales Representative,No,8,46112,0.14322452259181478,Low
+FAB0-2FF2,Lola,Gatecliffe,Technology,Senior Software Engineer,No,4,80975,0.1426864844307042,Low
+111D-E5EF,Edna,Alison,Technology,Software Engineer,No,10,48395,0.14240710262015474,Low
+EE63-4E57,Margalo,Pettwood,Technology,Senior Software Engineer,No,6,133949,0.14197028747466506,Low
+28F4-8367,Conny,Iveans,Technology,Machine Learning Engineer,No,5,39456,0.14138749564650346,Low
+FE0F-498F,Jerrie,Juares,Technology,Data Scientist,No,4,57686,0.14114144131678594,Low
+9AAB-DCD0,Staci,Leith,Technology,Software Engineer,Yes,10,105984,0.140489210560222,Low
+89A6-7EF1,Johan,Rudinger,Human Resources,HR Executive,No,6,70395,0.14039560794609854,Low
+E503-C500,Alexandro,De Pietri,Technology,Software Engineer,No,7,81906,0.14028668578128278,Low
+7A1F-F1A3,Dunstan,Whife,Sales,Sales Executive,No,3,84558,0.13908032563620934,Low
+CCAB-4B80,Monty,Demead,Technology,Analytics Manager,Yes,8,304520,0.138571777779194,Low
+3F0C-41A7,Mendie,Readie,Sales,Sales Executive,No,6,79828,0.13820005385170545,Low
+B995-E5CE,Anitra,Korfmann,Technology,Data Scientist,No,7,39198,0.13816480819834476,Low
+24DD-6D7C,Leshia,Jenking,Technology,Machine Learning Engineer,No,3,78242,0.13803729537738738,Low
+0846-2064,Hedvige,De Wolfe,Technology,Analytics Manager,No,3,230945,0.13794975443373306,Low
+91C6-564B,Thain,Pedri,Technology,Data Scientist,No,3,40561,0.1377293256991133,Low
+0CED-EE28,Ruthy,Pena,Technology,Data Scientist,No,10,47464,0.13745210601728225,Low
+494B-7047,Nicolina,Cordelle,Technology,Software Engineer,No,3,38358,0.1372017722953007,Low
+7FFD-C810,Claresta,Impy,Technology,Data Scientist,No,10,75821,0.13719735186645438,Low
+95CB-4E31,Pavlov,Pretor,Technology,Software Engineer,No,7,57837,0.13655481512190848,Low
+9D3C-DA45,Broddy,Jardine,Technology,Data Scientist,No,9,41857,0.13546847435558707,Low
+59DB-8465,Nancey,Luetkemeyers,Human Resources,HR Executive,No,9,85744,0.13537377483735027,Low
+D13E-E661,Benson,Van De Cappelle,Sales,Sales Executive,Yes,9,298558,0.1352812655790393,Low
+2637-BDCD,Davin,Nutley,Technology,Data Scientist,No,3,51682,0.13514350370144482,Low
+F5C3-07B0,Vitia,Southall,Technology,Software Engineer,No,7,25110,0.13478530633746408,Low
+C6F6-CDFE,Faythe,Ephson,Sales,Sales Representative,No,4,50513,0.13444971974532133,Low
+7054-B62C,Kain,Scoates,Technology,Machine Learning Engineer,No,3,188180,0.13292720234413255,Low
+A696-1216,Cynthy,Gainsford,Sales,Sales Executive,No,8,192475,0.1325127762795912,Low
+45A4-C1D0,Baxy,Goodliff,Technology,Software Engineer,No,4,74314,0.13233395644968202,Low
+BDE5-385A,Morten,Keig,Technology,Software Engineer,Yes,7,60494,0.1322607181304951,Low
+60B5-48ED,Hayden,Jacox,Sales,Sales Executive,No,9,135919,0.13214691766374542,Low
+C251-2A18,Honor,Jesson,Technology,Data Scientist,No,7,29791,0.1321350530301874,Low
+EDC5-6FB7,Sibelle,Hanse,Sales,Manager,No,3,396470,0.13206567943544792,Low
+4DA0-81D7,Cole,Vost,Human Resources,HR Executive,No,9,94534,0.13113753917786095,Low
+9085-1FE8,Fan,Pizey,Technology,Data Scientist,Yes,10,119917,0.13041176392531265,Low
+F93E-BDEF,Rodolfo,Askem,Technology,Machine Learning Engineer,Yes,8,130848,0.13005860332570507,Low
+E348-E12B,Burnaby,Guillet,Technology,Software Engineer,Yes,10,61298,0.13001297122713618,Low
+2B08-7D3D,Roderic,Daddow,Sales,Sales Representative,No,10,47326,0.12995460602159858,Low
+A409-26AC,Agretha,Shakelade,Technology,Engineering Manager,No,4,170803,0.12993768951014942,Low
+A0EC-C4AE,Eleanora,Issacoff,Sales,Sales Executive,No,3,106586,0.1296121123042488,Low
+9461-9439,Verne,Heads,Technology,Machine Learning Engineer,No,2,75816,0.12938255996742934,Low
+8EAF-4F79,Marrilee,Brosio,Technology,Senior Software Engineer,Yes,6,167879,0.12923692600893882,Low
+AACC-8B93,Kaleena,Ellsbury,Technology,Analytics Manager,No,2,462687,0.12908415580434585,Low
+41A7-9C19,Ginevra,Edson,Sales,Sales Executive,No,4,78937,0.12864348120716698,Low
+D245-5D80,Bank,MacEveley,Technology,Senior Software Engineer,Yes,7,148080,0.1284520962344016,Low
+56A5-271B,Chadwick,Buist,Technology,Senior Software Engineer,Yes,9,108095,0.12823041730810159,Low
+5416-F925,John,Tempest,Technology,Data Scientist,No,8,76331,0.12821539470253968,Low
+84AD-D566,Ashien,Villa,Technology,Software Engineer,No,4,30838,0.12799211688767964,Low
+A954-6310,Rosaline,Griffe,Technology,Machine Learning Engineer,Yes,9,207952,0.12783752906368287,Low
+FAC0-942B,Darbee,Larmor,Technology,Software Engineer,Yes,8,48377,0.12779489505977182,Low
+A923-9EF6,Alaine,Hinrichsen,Technology,Machine Learning Engineer,No,10,107008,0.12771808105367083,Low
+31FB-D496,Rakel,Ruston,Technology,Software Engineer,No,7,51454,0.12767845167810937,Low
+618D-7685,Maridel,O'Hederscoll,Technology,Data Scientist,No,9,96170,0.12708479181140347,Low
+9360-3A68,Cathyleen,Hallin,Technology,Data Scientist,No,7,41524,0.12694339064594087,Low
+3C31-30CB,Roxy,Firpi,Technology,Software Engineer,No,6,41664,0.12678537946684368,Low
+15D4-53C2,Bella,Stearn,Sales,Sales Executive,No,8,90726,0.12673053456608172,Low
+7486-A1B6,Ripley,Woodvine,Technology,Data Scientist,No,5,50570,0.12654391368183834,Low
+B102-5713,Adlai,Pettit,Sales,Manager,No,7,205622,0.12641925552384514,Low
+9658-7750,Ray,Holbie,Technology,Data Scientist,No,8,49550,0.12590150931259608,Low
+DF7E-3233,Basil,Gother,Sales,Sales Representative,No,8,44646,0.12588307083221792,Low
+8365-EB74,Umberto,Wallentin,Technology,Data Scientist,No,9,43854,0.12560148796896686,Low
+C8BC-3B77,Anna-diane,Allpress,Sales,Sales Executive,No,6,66488,0.1255826327256653,Low
+8373-07C6,Inge,Bullon,Technology,Engineering Manager,Yes,5,261970,0.12542150178234607,Low
+F523-1135,Derrik,Seage,Technology,Machine Learning Engineer,No,9,129703,0.12529756681780596,Low
+C27A-1115,Alasteir,Muge,Technology,Machine Learning Engineer,No,4,96514,0.12476744314394277,Low
+EE12-1C73,Phyllis,Wiles,Technology,Senior Software Engineer,No,3,44940,0.1245126704825329,Low
+C250-AF15,Ron,Hordle,Technology,Engineering Manager,No,7,178337,0.12329599190491682,Low
+23FC-93A5,Marinna,Snalham,Technology,Software Engineer,No,6,55565,0.12281178201738925,Low
+74F2-5C55,Skipper,Sambles,Technology,Data Scientist,No,10,108798,0.12279337114112962,Low
+565B-C207,Seline,Ganny,Technology,Data Scientist,No,9,47338,0.1226620206554756,Low
+C96B-43C7,Kristo,Casaro,Technology,Software Engineer,No,2,73075,0.12241081139110525,Low
+DD04-BDF8,Kile,Notton,Human Resources,HR Executive,No,5,132102,0.12232382048768871,Low
+ABB0-9B03,Josi,Ogilvy,Technology,Software Engineer,No,3,46366,0.12228390159484186,Low
+FFCF-0BD5,Sky,Mattioni,Human Resources,Recruiter,No,5,30683,0.12209129643572447,Low
+67D7-9785,Corinne,Andreaccio,Technology,Senior Software Engineer,No,9,126515,0.1219454178186362,Low
+9075-A294,Colby,Yakebowitch,Sales,Sales Executive,No,6,71832,0.12162506095897868,Low
+65A0-5D04,Ginnifer,Grigoletti,Technology,Data Scientist,No,7,62016,0.12136079907128446,Low
+E1FE-67B5,Lothaire,Darlow,Technology,Senior Software Engineer,No,4,126055,0.1212361686459768,Low
+B492-D447,Aurthur,Rittelmeyer,Sales,Sales Executive,No,7,128719,0.1209740423657966,Low
+3C78-06E7,Konstantin,Muldownie,Technology,Software Engineer,No,4,85074,0.12089195704557892,Low
+637B-DBAD,Lovell,Larmor,Technology,Software Engineer,Yes,9,81297,0.1194861427590645,Low
+9DFE-1FD5,Angel,Hazeup,Human Resources,HR Manager,No,10,463051,0.11898427625953754,Low
+9900-1159,Kristien,Vedikhov,Sales,Sales Executive,No,8,215327,0.11896861276632131,Low
+7D95-B5B1,Glenna,Blackston,Technology,Senior Software Engineer,No,4,70737,0.11885714975174755,Low
+D7F8-1775,Benyamin,Jane,Sales,Sales Executive,No,8,121303,0.11772347603071742,Low
+B57F-B5CE,Adriano,Blackshaw,Technology,Machine Learning Engineer,No,5,78934,0.1176621995526561,Low
+246E-3383,Jamesy,Barnardo,Sales,Sales Executive,No,7,113512,0.11710054488405311,Low
+87D2-8B67,Joana,McDougal,Technology,Machine Learning Engineer,Yes,10,152278,0.1169489452165599,Low
+C1E8-5AAB,Pierce,Abadam,Sales,Sales Executive,No,6,69539,0.11654387602868012,Low
+1BAE-4DA1,Jessalin,Macrow,Technology,Software Engineer,No,5,28288,0.11648789099275683,Low
+8E5B-CBBF,Creigh,Lissaman,Sales,Sales Executive,No,7,67814,0.11511967624761865,Low
+1A6D-AF5D,Clair,Muldownie,Technology,Engineering Manager,No,5,243908,0.11461630441420918,Low
+ACA9-5DC2,Mireielle,Chstney,Sales,Sales Executive,No,10,205159,0.11411478098158058,Low
+4969-9A35,Thekla,Flintuff,Technology,Software Engineer,Yes,10,137427,0.11408866079093852,Low
+781E-4257,Pepi,Clift,Technology,Machine Learning Engineer,No,2,63201,0.11348909701498229,Low
+F961-5A03,Alejandrina,Pea,Technology,Machine Learning Engineer,No,7,105398,0.11310658582024345,Low
+4846-2EC2,Luise,Ornillos,Technology,Software Engineer,No,2,56187,0.1130230394406632,Low
+F72B-49FF,Gerianne,Tidbold,Technology,Machine Learning Engineer,No,4,251681,0.11287346557469505,Low
+B24C-18BF,Timothy,Plewright,Sales,Sales Executive,No,6,93170,0.11275553535921516,Low
+6151-4A92,Milicent,Kiossel,Technology,Machine Learning Engineer,No,4,105411,0.11240166594377766,Low
+8A40-C85A,Reggie,Matthewman,Technology,Software Engineer,Yes,10,53325,0.1110336846890197,Low
+8F78-4A32,Sigismundo,Durtnel,Technology,Data Scientist,No,7,31962,0.11100975112477028,Low
+8026-658D,Dana,Lobb,Technology,Machine Learning Engineer,Yes,9,174019,0.11031264495916257,Low
+07F6-D61B,Jodee,Vala,Technology,Software Engineer,No,4,23995,0.11018547943105624,Low
+9A87-71F6,Kathye,Malia,Technology,Software Engineer,No,8,95808,0.11004936140239625,Low
+682D-8FD8,Maridel,Valentin,Technology,Engineering Manager,No,4,188516,0.10985506231497631,Low
+1359-BEE3,Fawn,Pyke,Technology,Data Scientist,No,9,52581,0.10965491728974318,Low
+6EEF-5B17,Bo,Readitt,Technology,Engineering Manager,No,7,339731,0.10962327473675457,Low
+11C2-2B5B,Aurlie,Demeza,Technology,Machine Learning Engineer,No,6,92778,0.10950418490781065,Low
+9FE1-0345,Eldridge,Artois,Technology,Data Scientist,No,10,87175,0.1088325468194509,Low
+21C8-00EC,Geoff,Veschambre,Technology,Senior Software Engineer,No,4,52314,0.10866062576353176,Low
+15B3-F392,Anthiathia,Streeting,Sales,Sales Representative,No,8,65612,0.1085363995472328,Low
+0C7B-2EA6,Oswell,McCloid,Technology,Data Scientist,No,9,39015,0.1081778750901607,Low
+8663-3E02,Kleon,Monnery,Technology,Analytics Manager,No,9,276322,0.10815474980291985,Low
+C6EC-FEB5,Charlena,Severwright,Sales,Sales Executive,No,10,151141,0.1078896633920507,Low
+7B98-EA6F,Gabriello,Clemente,Technology,Data Scientist,No,10,108623,0.10788961578075872,Low
+CD7F-377F,Kendricks,Tribe,Sales,Sales Executive,No,6,46283,0.10787086853681839,Low
+4C66-6E16,Niki,Boseley,Technology,Engineering Manager,No,5,335261,0.10779408229370296,Low
+3A2C-ABB8,Gawain,Dewdney,Technology,Software Engineer,No,7,28646,0.10779021643832212,Low
+184D-06FF,Waly,McCoish,Technology,Data Scientist,No,5,35757,0.10756026593410777,Low
+D584-4E31,Patrica,Lamyman,Human Resources,Recruiter,No,10,67264,0.10694703230035518,Low
+8078-6154,Hattie,Algeo,Sales,Manager,No,5,172070,0.10678689090043765,Low
+5544-4583,Jennee,Proske,Sales,Sales Executive,No,8,142853,0.10655697831624712,Low
+D18F-8C48,Feliza,Jeschner,Technology,Engineering Manager,No,6,152322,0.10627126882939937,Low
+86E2-73D1,Purcell,Keig,Technology,Machine Learning Engineer,No,9,81115,0.10604792032230012,Low
+5A65-768A,Felicity,Hayler,Sales,Sales Executive,No,8,86038,0.10545920805456985,Low
+C389-FC34,Lin,Lauga,Technology,Software Engineer,No,6,28828,0.1051233604143128,Low
+C1B4-46B2,Hoebart,Bennen,Technology,Senior Software Engineer,No,7,73326,0.10499193370979175,Low
+C900-9EF9,Josiah,Sloam,Sales,Sales Executive,No,8,127014,0.10409025697795876,Low
+9CC0-FF43,Gussy,Gaber,Technology,Software Engineer,No,5,35586,0.10344295227497895,Low
+A366-C17A,Jodie,Le Breton De La Vieuville,Technology,Machine Learning Engineer,No,10,126463,0.10343484898363953,Low
+A4E5-CE62,Tandy,Curley,Technology,Machine Learning Engineer,No,3,62324,0.10325864902178152,Low
+F80F-29CB,Dalton,Liddicoat,Technology,Machine Learning Engineer,No,4,77420,0.10311651990841235,Low
+43DD-6998,Angelia,Letrange,Technology,Analytics Manager,No,3,517695,0.10279865922433302,Low
+DA17-A31F,Gleda,Verzey,Technology,Machine Learning Engineer,No,3,78275,0.10253105490516239,Low
+2D85-ABDD,Myrtie,Tythe,Sales,Sales Executive,No,8,65094,0.10248395880066612,Low
+3C7D-86ED,Joyan,Brason,Sales,Sales Executive,No,10,104426,0.1024814249416166,Low
+2857-A950,Chauncey,Golt,Sales,Sales Executive,No,5,64852,0.10133310960288457,Low
+68FB-06A7,Elle,Balcombe,Sales,Sales Executive,No,10,180996,0.10123778217423833,Low
+B063-A2B5,Forester,Bentjens,Sales,Sales Executive,No,8,81654,0.10119720307655604,Low
+1424-0B0C,Annmaria,Keeler,Technology,Senior Software Engineer,Yes,4,356378,0.10104385859331147,Low
+ABDA-F749,Emmit,Le Provost,Technology,Machine Learning Engineer,No,6,49343,0.10073698701328108,Low
+FBC2-C5FA,Hillel,Quenby,Technology,Data Scientist,No,9,74172,0.10062573443086505,Low
+F997-FE6C,Meryl,Slucock,Technology,Software Engineer,No,9,41601,0.09985228505504994,Low
+46ED-4007,Ulysses,Wathan,Sales,Sales Executive,No,9,140097,0.09981975957974276,Low
+5802-2A7E,Martyn,Watt,Technology,Analytics Manager,No,6,130012,0.09952956076679326,Low
+74F3-DF3D,Lian,Ouslem,Human Resources,HR Executive,No,7,49131,0.09940806287003336,Low
+307F-9BFA,Elly,Kennan,Technology,Software Engineer,No,9,94499,0.09870930696839704,Low
+C292-EC0C,Rosamond,Mattaser,Technology,Software Engineer,No,6,27219,0.09841684078319439,Low
+0592-D909,Jamill,Woolger,Technology,Analytics Manager,No,2,495977,0.09838732476481965,Low
+63E9-F74A,Amos,Simcox,Technology,Machine Learning Engineer,No,7,67708,0.09818112824890346,Low
+676C-C884,Ettie,Watt,Technology,Software Engineer,No,3,26937,0.09803443425590086,Low
+388D-DB68,Maybelle,Hurler,Human Resources,Recruiter,No,7,34320,0.09797731126119683,Low
+6E61-A2BA,Adelaide,Somner,Sales,Sales Executive,No,6,111750,0.0978077046498231,Low
+469A-8121,Baxie,Rising,Technology,Engineering Manager,No,10,328415,0.09764606130598706,Low
+296A-A685,Dina,Paice,Technology,Data Scientist,No,7,30783,0.09741677665858398,Low
+9862-8904,Loella,Woodrough,Technology,Machine Learning Engineer,No,3,77798,0.09741304561952033,Low
+7589-66E3,Rickey,Colafate,Sales,Sales Executive,No,8,232155,0.09729345221458592,Low
+F8D4-3CAB,Lynda,Robken,Human Resources,HR Executive,No,4,99052,0.0969632932871836,Low
+BD94-98E0,Darrin,Roo,Technology,Software Engineer,No,3,32679,0.09653547258186868,Low
+6FE3-2270,Danita,Paal,Sales,Sales Executive,No,8,115982,0.09621871503168937,Low
+3EB2-9111,Ginger,Blinde,Technology,Data Scientist,No,10,35749,0.09614472790853494,Low
+E616-CAD8,Iseabal,Sabey,Technology,Engineering Manager,No,7,200409,0.09533989466582851,Low
+5D73-961A,Padraig,Pabel,Technology,Senior Software Engineer,No,6,90487,0.0952681291288497,Low
+AA67-CB22,Obadias,Izhaky,Technology,Senior Software Engineer,No,7,167509,0.09505280601652609,Low
+C6D7-A568,Eve,Takkos,Sales,Sales Representative,No,10,48922,0.09496130690487997,Low
+C730-6B13,Ariadne,Isakov,Technology,Data Scientist,No,9,85884,0.09476828403459986,Low
+776A-CDBC,Catharina,Sandle,Sales,Sales Executive,No,6,82147,0.09476176144300277,Low
+5F4E-EE5A,Mamie,Neagle,Technology,Machine Learning Engineer,No,7,87762,0.09458465695157323,Low
+BFE7-5EA8,Siobhan,Antognelli,Sales,Sales Executive,No,9,248987,0.09437277558085205,Low
+B44E-8AEE,Carlynn,Bartolic,Sales,Sales Executive,No,7,181164,0.09424018248421728,Low
+C525-8BB9,Briggs,Pettet,Technology,Data Scientist,No,9,70872,0.09417366203356296,Low
+5B0B-B105,Richard,Titchen,Sales,Manager,No,2,360384,0.094120395669531,Low
+3B2D-9E60,Flora,Kowalski,Technology,Senior Software Engineer,No,2,236732,0.0940088816849437,Low
+D676-4ECC,Florenza,Nesbit,Technology,Software Engineer,No,8,57296,0.09383819045177422,Low
+40CC-6231,Rodi,McGerraghty,Technology,Software Engineer,No,6,54566,0.09367509782580777,Low
+AB03-8820,Daryle,Boarder,Sales,Manager,No,9,313198,0.0933900122381232,Low
+95D8-5DC7,Udall,Dowson,Technology,Engineering Manager,No,8,241907,0.09336847713663327,Low
+7F1C-20B8,Page,Sculpher,Technology,Data Scientist,No,9,65796,0.09323611483153271,Low
+2E9A-BD2E,Blake,Metheringham,Sales,Manager,No,9,432191,0.0931053461754747,Low
+61E2-6540,Holmes,Disdel,Technology,Senior Software Engineer,No,4,44256,0.09310241211306107,Low
+C0C7-A3EF,Hagen,Worge,Sales,Sales Executive,No,10,125587,0.09240479476885816,Low
+61CC-2C1D,Jayme,Desseine,Technology,Engineering Manager,No,6,217544,0.0922279141487144,Low
+C96F-0F3B,Jessa,Glasscoo,Sales,Sales Representative,No,10,48147,0.09221585411164104,Low
+45D2-369E,Melvin,McGeneay,Technology,Data Scientist,No,9,70182,0.09105575039438632,Low
+4563-8637,Vernor,Farrell,Sales,Sales Executive,No,5,75635,0.09083893855840623,Low
+380F-A08A,Evvy,Labbez,Sales,Sales Executive,No,8,142488,0.09065541980690242,Low
+41DC-E8B5,Ware,Casbon,Sales,Sales Executive,No,8,106840,0.09039984841339203,Low
+3A36-DA50,Leia,Jackes,Technology,Senior Software Engineer,No,5,80374,0.08998833458040091,Low
+F9B6-C80B,Veronica,Farlham,Technology,Software Engineer,No,10,43211,0.08969488277188402,Low
+C385-CDBE,Filide,Dinnies,Technology,Machine Learning Engineer,Yes,10,218940,0.08949175237340855,Low
+874D-5D4C,Clywd,Burril,Technology,Analytics Manager,No,2,456418,0.0892112419707936,Low
+2EF6-8D96,Lelia,Giles,Technology,Software Engineer,No,4,22965,0.08850613021492094,Low
+B1EC-849B,Paule,Mapplebeck,Sales,Sales Executive,No,10,87039,0.08803978980854443,Low
+5AA7-C7BA,Reggis,Greenset,Technology,Engineering Manager,No,5,292386,0.08799169362137611,Low
+B09D-DFEC,Eustace,Skune,Technology,Data Scientist,No,9,62999,0.08795170777149032,Low
+E6F7-EF68,Joaquin,Bockmann,Sales,Sales Executive,No,4,52318,0.08785810220308926,Low
+64D6-0D5F,Sherwood,Furlow,Technology,Analytics Manager,Yes,10,368494,0.08781086446860263,Low
+9BD6-2C43,Wallas,Crinage,Sales,Sales Executive,No,7,92022,0.08778358206964242,Low
+D6D2-184B,Valenka,Kayley,Technology,Senior Software Engineer,No,5,115399,0.08767124889357708,Low
+A690-3D5D,Lynea,Ashurst,Technology,Senior Software Engineer,Yes,9,253952,0.08752323459618488,Low
+EA3A-E005,Reinhold,Bradane,Technology,Software Engineer,No,6,26363,0.08741270846683856,Low
+D696-9D82,Eberto,Flaherty,Technology,Data Scientist,No,10,65416,0.08723359103257737,Low
+CDAC-40FE,Gwenora,Fourcade,Technology,Machine Learning Engineer,No,4,75810,0.08671164807357229,Low
+6EDB-94B7,Earle,Willowby,Technology,Engineering Manager,No,7,195911,0.08584022010107571,Low
+7DD6-128C,Auguste,Windsor,Sales,Sales Executive,No,8,114246,0.08548236939035872,Low
+6112-8476,Kore,Munn,Technology,Software Engineer,No,8,49882,0.08534073119889872,Low
+8369-ED26,Randie,Tolliday,Technology,Machine Learning Engineer,No,4,83894,0.08514146770373728,Low
+806F-B986,Judie,Lowndsborough,Technology,Machine Learning Engineer,Yes,6,93490,0.08507326587369204,Low
+CCE7-36ED,Dwain,Nias,Technology,Machine Learning Engineer,No,4,236739,0.08465303699584,Low
+5C48-9106,Darwin,Capelle,Technology,Data Scientist,No,8,53929,0.08448412025612505,Low
+81F1-950F,Sapphire,Prayer,Technology,Analytics Manager,No,4,174400,0.08431602614769024,Low
+D39D-4015,Joan,Camings,Technology,Software Engineer,No,8,46388,0.08428281451305314,Low
+2374-7581,Brian,Josskovitz,Technology,Senior Software Engineer,No,7,72840,0.08427344357984688,Low
+07C3-7429,Hendrik,Blenkharn,Technology,Machine Learning Engineer,No,6,54470,0.0839915285750515,Low
+0FE8-B881,Rockie,Iseton,Sales,Sales Executive,No,4,118048,0.08374413331519508,Low
+F1B6-31B7,Idette,Connett,Human Resources,HR Executive,No,4,48797,0.08371010270027124,Low
+1217-CE30,Marchelle,Duffield,Sales,Sales Executive,No,9,173037,0.0835345550497975,Low
+CD59-7F94,Mathe,Burrows,Sales,Sales Executive,No,8,341039,0.08293838232786849,Low
+CD0F-DE05,Prudence,Cockrell,Technology,Software Engineer,No,9,50175,0.08272598749631134,Low
+5741-0022,Rosene,Larmett,Technology,Engineering Manager,No,7,190198,0.08235450063877744,Low
+8DB6-5FC6,Madalena,Leneham,Sales,Sales Executive,No,3,69078,0.08217323944028378,Low
+3B90-B998,Giffy,Rofe,Technology,Data Scientist,No,8,43998,0.0821053776926206,Low
+4FAC-96CB,Dwayne,Sturror,Sales,Sales Executive,No,3,110542,0.08208122550784994,Low
+4BED-C7C2,Kahlil,Kelso,Technology,Software Engineer,No,3,29722,0.08105870940016395,Low
+D825-CC31,Debera,Extence,Technology,Machine Learning Engineer,No,7,44082,0.08054107733914546,Low
+AAD7-8DDC,Simeon,Cosslett,Technology,Engineering Manager,No,2,337946,0.0796872506804041,Low
+AE51-5502,Randy,Luxford,Technology,Data Scientist,No,5,25986,0.07966103653612076,Low
+AB81-A3A0,Jerrome,Furney,Sales,Sales Executive,No,9,96319,0.07964594985279279,Low
+F430-0404,Randie,Mouth,Sales,Sales Executive,No,9,237749,0.0795917293353374,Low
+BBD0-FB7D,Edin,Savill,Sales,Sales Executive,No,4,87629,0.07943402553338384,Low
+03D3-AA88,Mycah,Brolechan,Technology,Software Engineer,No,4,42250,0.07932523217132091,Low
+0EA5-3A95,Brooks,Lackeye,Technology,Software Engineer,No,5,53271,0.07915903440928801,Low
+2BEA-43B2,Clay,Carabine,Technology,Software Engineer,No,9,103198,0.07869557798140336,Low
+7845-EF8F,Marshal,Goodbur,Technology,Engineering Manager,No,6,292500,0.0784012697007883,Low
+13E5-8466,Cody,Tipple,Sales,Manager,No,8,410970,0.07823318525041396,Low
+3D9E-FB05,Raynor,Deane,Sales,Sales Executive,No,6,75555,0.07794783029313733,Low
+E399-E4F6,Edan,Fechnie,Sales,Sales Executive,No,5,105502,0.07789150766437739,Low
+D69C-8F84,Sada,Torrent,Technology,Data Scientist,No,8,59899,0.07775010522607591,Low
+04D7-C8F3,Scarlett,Elstob,Technology,Data Scientist,No,7,42052,0.07762204184132492,Low
+5919-4ADE,Lelah,Blackney,Technology,Senior Software Engineer,No,4,65486,0.07759051080170147,Low
+4C41-7F73,Libby,Mustoe,Technology,Machine Learning Engineer,Yes,6,94318,0.07754378890253058,Low
+278C-D482,Flora,Flounders,Technology,Software Engineer,No,7,28751,0.07736836941970728,Low
+5818-560C,Donny,Tosh,Technology,Senior Software Engineer,No,9,159438,0.07691596626225367,Low
+3642-EEAE,Eleanore,Gundrey,Technology,Data Scientist,No,8,56053,0.0767167829141406,Low
+73CF-4956,Hannis,Waslin,Technology,Data Scientist,No,10,102022,0.07668475084977447,Low
+C54B-DBC5,Lilyan,Martinet,Sales,Sales Executive,No,9,115114,0.07662649915572267,Low
+03EF-5904,Shepperd,Brittain,Technology,Machine Learning Engineer,No,9,195261,0.0764071788942343,Low
+0AA2-881A,Jeffrey,Mildmott,Technology,Software Engineer,No,6,29126,0.07562316929236151,Low
+9F02-0D39,Bell,Di Biasi,Technology,Analytics Manager,No,7,252301,0.0756089798294311,Low
+E7D3-03C9,Whitman,Schruyers,Sales,Sales Executive,No,10,91179,0.07556907484090548,Low
+1243-8B63,Jourdain,Kither,Technology,Senior Software Engineer,No,5,110761,0.07538685697356795,Low
+E46A-3676,Kele,Halsworth,Sales,Sales Executive,No,7,128222,0.07522778706125878,Low
+29AC-099C,Boy,Greenall,Technology,Engineering Manager,No,3,115110,0.07518045624171102,Low
+7BD4-7BFB,Kerr,Sporner,Technology,Software Engineer,No,7,25276,0.07516716179949529,Low
+97F4-0B14,Vernen,Powner,Technology,Senior Software Engineer,No,10,97126,0.07502929492996496,Low
+D457-AB87,Geoffrey,Bambery,Sales,Sales Executive,No,5,105859,0.07502694679466593,Low
+00A3-2445,Wyatt,Ziehm,Technology,Machine Learning Engineer,No,10,126238,0.0749899677835953,Low
+1C6C-3B67,Emilie,Panter,Technology,Software Engineer,No,8,96632,0.07458057007308422,Low
+1BCC-100B,Virgil,Howat,Technology,Machine Learning Engineer,No,3,248115,0.07413745975090885,Low
+60A3-AFA2,Gracie,Horley,Technology,Software Engineer,No,3,85006,0.07349991666063199,Low
+C2DD-9D37,Ring,Genge,Sales,Sales Executive,No,10,106277,0.07303639402379028,Low
+CEE0-94C3,Olvan,Pilgram,Sales,Sales Representative,No,9,70535,0.07277377186381871,Low
+B341-8D6A,Clotilda,Lacrouts,Technology,Software Engineer,No,8,48125,0.07258972690013066,Low
+34FB-D8F3,Sheffie,McCrum,Technology,Engineering Manager,No,4,285138,0.07242724788911976,Low
+2A04-49D1,Tallie,Le Pine,Technology,Engineering Manager,No,9,372980,0.07207112826575952,Low
+6125-FEC8,Myrtie,Corbie,Technology,Software Engineer,No,7,50046,0.0719083279455301,Low
+1D32-9620,Eldredge,Probyn,Human Resources,HR Executive,No,5,55805,0.07179527609587359,Low
+C25C-C434,Jillayne,Goshawke,Technology,Software Engineer,No,10,71257,0.0716902493721145,Low
+A7BB-F5A7,Anna-diana,Horbart,Sales,Manager,No,8,476151,0.07142426070553329,Low
+E72B-64FA,Elnar,Elsby,Technology,Engineering Manager,No,4,273211,0.07124552412329815,Low
+8FF0-0F7A,Nanine,Barrie,Technology,Engineering Manager,Yes,7,153420,0.07115389040015543,Low
+6A09-C910,Arri,Brooking,Technology,Software Engineer,No,6,35270,0.07108607263343114,Low
+4862-E40F,Cob,Stewart,Technology,Analytics Manager,No,4,381759,0.07099281695151445,Low
+BAF9-933D,Pauly,Gero,Human Resources,HR Executive,No,8,131047,0.07044277992095735,Low
+5C7B-86C0,Jeanie,Geater,Technology,Senior Software Engineer,No,8,186169,0.07020987858337954,Low
+3EAA-95E5,Beatrix,Epelett,Technology,Machine Learning Engineer,No,4,265523,0.06993770526280825,Low
+4CCA-B1E6,Dolf,Featenby,Sales,Sales Executive,No,10,176705,0.06930915941484313,Low
+C77A-2348,Mortimer,Planks,Technology,Software Engineer,No,5,45085,0.06915185198026816,Low
+A590-DF69,Cortney,Wann,Technology,Software Engineer,No,7,71553,0.06891314199579245,Low
+C95C-CE06,Stillman,Castiello,Sales,Sales Representative,No,8,75667,0.06843920052569055,Low
+5A78-0F17,Wilfred,Jasik,Sales,Sales Executive,No,5,104176,0.06838341392089112,Low
+1749-81A2,Elora,Bentjens,Technology,Software Engineer,No,10,65860,0.0681805215150606,Low
+79E4-6632,Tailor,Cansfield,Technology,Software Engineer,No,5,37322,0.06733795378963815,Low
+D351-C7E4,Doralin,Whiley,Technology,Data Scientist,No,9,73577,0.06724287308849074,Low
+9ED3-ED64,Horatio,Cristoferi,Technology,Software Engineer,No,2,31618,0.06719018866684992,Low
+25F5-0EAF,Amargo,Briddock,Sales,Sales Executive,No,6,104898,0.06717848264062587,Low
+656C-09EA,Anna-maria,Diegan,Technology,Senior Software Engineer,No,3,52850,0.06685076032746128,Low
+3012-1A41,Leonelle,Simco,Sales,Sales Executive,No,10,102059,0.06668711836077057,Low
+71CC-7412,Issi,Early,Technology,Engineering Manager,No,7,179602,0.06650306849870241,Low
+58FA-C451,Wayne,Beekmann,Technology,Software Engineer,No,8,42008,0.06622926901197544,Low
+9D01-8A02,Garrett,Forrester,Technology,Software Engineer,No,8,70682,0.06599579665935143,Low
+6661-FA04,Clive,Sherwen,Technology,Software Engineer,No,8,49447,0.06582269049089363,Low
+D106-E487,Dori,Bevens,Sales,Sales Executive,No,8,204005,0.06566938313527629,Low
+993B-186B,Lewiss,Janosevic,Sales,Sales Executive,No,7,73918,0.06557792354659556,Low
+E099-3FCC,Haywood,Ruprich,Technology,Data Scientist,No,7,83951,0.06490854456866499,Low
+82B4-8569,Adrian,Swatman,Sales,Manager,No,4,313891,0.06467717353603095,Low
+F98B-61B3,Candis,Defew,Technology,Data Scientist,No,8,72118,0.06444730201237622,Low
+022A-0219,Francine,Fernez,Technology,Software Engineer,No,10,86639,0.06437630831837145,Low
+67ED-A630,Adan,Fradgley,Sales,Sales Executive,No,9,102061,0.06386379060961427,Low
+1C6F-87AA,Jolene,Stenet,Sales,Sales Executive,No,6,107966,0.0638506440404782,Low
+AA87-13D8,Rita,Chrismas,Technology,Data Scientist,No,9,44388,0.06349717621781298,Low
+47A0-559B,Ermentrude,Berrie,Technology,Engineering Manager,No,10,293132,0.06321231987330052,Low
+B50B-5A18,Paulina,Senecaut,Technology,Software Engineer,No,10,42333,0.06310963312915835,Low
+B59D-CA4C,Ichabod,Mabbot,Sales,Sales Executive,No,7,110057,0.06269010865486456,Low
+9728-1A5B,Vernen,Rennie,Sales,Sales Executive,No,10,191771,0.06257094720078177,Low
+76ED-1CF5,Spenser,Pyzer,Technology,Software Engineer,No,8,105126,0.062467166310691685,Low
+E7F5-0AD1,Walden,Skuce,Technology,Machine Learning Engineer,No,5,55814,0.06239343284099718,Low
+E7A6-33A3,Amye,Townes,Technology,Data Scientist,No,10,83590,0.06204106978286642,Low
+F401-1B75,Nevins,Forst,Technology,Software Engineer,No,7,26542,0.06195102453208557,Low
+FB1D-5A51,Allys,Ruberry,Technology,Software Engineer,No,5,25500,0.06187618189703931,Low
+DF63-0D3C,Roda,Costin,Technology,Analytics Manager,No,8,546549,0.06178981768572428,Low
+5731-90E6,Leonidas,Clarke-Williams,Technology,Analytics Manager,No,10,542695,0.061571231228274105,Low
+427A-8C69,Pasquale,Abreheart,Technology,Analytics Manager,No,10,393294,0.061412085781671406,Low
+B52E-BF41,Salomi,Finlry,Technology,Data Scientist,No,9,36280,0.0611465122165922,Low
+5293-AC5C,Sydney,Metham,Sales,Sales Executive,No,8,101906,0.06089111175546549,Low
+8F7F-015D,Lion,Ewbanck,Technology,Engineering Manager,No,7,249071,0.06084151589519991,Low
+8ACE-C5CE,Germana,Gulvin,Sales,Sales Executive,No,9,121510,0.06052275879998652,Low
+6925-864E,Lilith,Cargen,Technology,Senior Software Engineer,No,5,43644,0.05993908160974619,Low
+ED73-F078,Ernaline,Napolione,Technology,Software Engineer,No,10,136521,0.05993309071726717,Low
+0AE7-DDE2,Martyn,Rathke,Technology,Machine Learning Engineer,No,4,46850,0.05968301353232878,Low
+8BCA-723F,Normy,De la Harpe,Technology,Data Scientist,No,8,43487,0.05960034792714982,Low
+CACA-0D62,Zarla,Farrans,Technology,Data Scientist,No,8,121881,0.05949758258754143,Low
+0FC8-561B,Caryl,Loving,Technology,Senior Software Engineer,No,10,93591,0.05940502307193525,Low
+12E5-9BD1,Kessiah,Tallet,Technology,Senior Software Engineer,No,2,297181,0.05865738647097356,Low
+DD78-E811,Addy,Slimings,Technology,Data Scientist,No,9,60549,0.057929288376134716,Low
+AB3B-98D9,Franky,Dorie,Technology,Software Engineer,No,3,34823,0.05790714811800521,Low
+1453-D3D8,Magnum,Dublin,Technology,Machine Learning Engineer,No,7,60967,0.05761933994776318,Low
+08FC-817E,Milka,Vinas,Technology,Software Engineer,No,7,30217,0.056866590007975705,Low
+8328-A764,Granger,Kenworthey,Technology,Software Engineer,No,5,30720,0.056739984414231615,Low
+0FBB-4ABE,Heywood,Westnage,Technology,Senior Software Engineer,No,3,82174,0.055838521072651755,Low
+9C57-828C,Stearn,Bever,Technology,Senior Software Engineer,No,9,242890,0.05571280268991572,Low
+4316-C080,Padraig,Carnell,Technology,Senior Software Engineer,No,9,238630,0.055654128031402614,Low
+F4D2-F6F2,Vi,Khadir,Technology,Engineering Manager,No,8,287710,0.054963579099558076,Low
+6AD1-5EE8,Donetta,Duberry,Technology,Data Scientist,No,6,47183,0.05480009547137541,Low
+05B0-755F,Sollie,Arnke,Technology,Data Scientist,No,9,57890,0.05449221946992879,Low
+7335-4656,Cristy,Dumbarton,Technology,Machine Learning Engineer,No,9,223124,0.05414865167032429,Low
+DFA9-990E,Cale,Holston,Sales,Sales Executive,No,10,108315,0.054141510593040995,Low
+A531-8159,Carlyn,Pavese,Technology,Data Scientist,No,10,82099,0.05385986925526577,Low
+58C8-63FA,Pierce,Birkby,Technology,Senior Software Engineer,No,10,126505,0.05367480826201963,Low
+1EEB-ABF7,Stephenie,Cronkshaw,Technology,Software Engineer,No,3,43588,0.05358648982035465,Low
+EDF2-2659,Robena,Oris,Technology,Senior Software Engineer,No,5,64398,0.05344747076474117,Low
+9CE9-B0D5,Hilary,McPhee,Technology,Data Scientist,No,8,60754,0.053116891279546524,Low
+21CB-EF3E,Eleanora,Thornbarrow,Technology,Senior Software Engineer,No,10,208338,0.0530900537530225,Low
+9C24-CD7A,Yoshiko,Abrahart,Technology,Analytics Manager,No,8,349793,0.0521831337999029,Low
+D921-AC35,Jeniece,Mac,Technology,Senior Software Engineer,No,8,104720,0.05212732454872178,Low
+D077-169C,Gustavo,Chatel,Sales,Sales Executive,No,10,150731,0.05192647167307096,Low
+5AC6-91D4,Terese,Burdess,Technology,Machine Learning Engineer,No,4,56946,0.0518993554869098,Low
+E430-E462,Marvin,Switland,Technology,Senior Software Engineer,No,7,194982,0.05188919712830118,Low
+257B-8130,Erastus,Pennings,Technology,Senior Software Engineer,No,7,47676,0.050647574944182434,Low
+6653-BD41,Selle,Barrington,Technology,Engineering Manager,No,7,238435,0.05035946155876531,Low
+DFA2-1B8F,Haily,Jordi,Sales,Sales Executive,No,7,83864,0.050333900280365274,Low
+CED0-8D31,Dulci,Berthot,Technology,Analytics Manager,No,8,454993,0.05013879742331893,Low
+6E64-8D30,Libbey,McCreary,Sales,Sales Executive,No,8,108213,0.04968697975100872,Low
+E5C1-B122,Camila,Hernik,Sales,Sales Executive,No,10,116057,0.049525913846207886,Low
+A11D-324A,Yorgo,Ferrolli,Sales,Manager,No,6,152147,0.049179813150135816,Low
+2523-EFD4,Vanny,Ruggen,Technology,Senior Software Engineer,No,9,154405,0.04909648137310011,Low
+63B0-1036,Persis,Christon,Technology,Software Engineer,No,5,52957,0.04894480368279325,Low
+CF2F-8CA3,Lindy,Rawstorne,Sales,Sales Executive,No,10,76693,0.0489115524713197,Low
+5B0E-31FB,Hasheem,Mance,Technology,Software Engineer,No,9,45927,0.04890200184700243,Low
+9C71-34AE,Yvor,Walaron,Technology,Software Engineer,No,10,69119,0.04832510377307522,Low
+085C-7FC2,Emmerich,Wallicker,Sales,Sales Executive,No,10,176158,0.04822131809946372,Low
+041A-31B0,Gerri,Fullerlove,Technology,Software Engineer,No,10,50386,0.048169166442512,Low
+B3FE-D332,Josephine,Stickley,Technology,Software Engineer,No,9,93181,0.047759744752864534,Low
+2FC8-999D,Terrie,Barnish,Technology,Analytics Manager,No,7,240633,0.04731365246065431,Low
+2E72-4BF1,Grace,Gohier,Sales,Manager,No,10,426142,0.047240936131023765,Low
+6E7B-D50D,Anet,Dublin,Technology,Senior Software Engineer,No,9,253077,0.0467465301304141,Low
+7349-CCE0,Elisabeth,Pettyfar,Technology,Software Engineer,No,9,85568,0.04655222220306867,Low
+692B-7152,Murry,Dominici,Sales,Sales Executive,No,10,249553,0.04648631410778263,Low
+AB5F-244C,Horst,Mynett,Technology,Data Scientist,No,10,73643,0.046434584449384614,Low
+79F3-8AA5,Lacy,Domerc,Human Resources,HR Executive,No,10,98608,0.046040170148881794,Low
+D199-1896,Lin,Dibbs,Sales,Sales Executive,No,10,206277,0.045917839231737985,Low
+B5C6-F8D5,Rafaelita,Lere,Technology,Analytics Manager,No,8,295688,0.04581287847094341,Low
+3994-472A,Rolf,Cunah,Technology,Software Engineer,No,10,153909,0.0455450944707852,Low
+D754-4CDF,Brien,Erett,Technology,Senior Software Engineer,No,5,55541,0.04547018300976211,Low
+B990-35DA,Appolonia,Francis,Technology,Data Scientist,No,9,116165,0.04504000779969858,Low
+9E22-6287,Gifford,Poynser,Technology,Machine Learning Engineer,No,10,145337,0.044438689898349766,Low
+586E-5C14,Gunther,Keays,Technology,Software Engineer,No,10,58551,0.04357416312303,Low
+EE39-C8F2,Jaclin,Chadburn,Technology,Software Engineer,No,10,46514,0.04328084855407464,Low
+E8F5-C47D,Jayne,Mickleburgh,Human Resources,HR Executive,No,10,97153,0.04263800389882413,Low
+80BE-E2B5,Jill,Hellewell,Technology,Senior Software Engineer,No,8,110744,0.04249235369443245,Low
+DA4C-7F2E,Carmita,Kenion,Technology,Analytics Manager,No,6,178836,0.04216793780437266,Low
+AF77-0F6B,Germana,Ludlom,Technology,Software Engineer,No,8,57327,0.042013454691067785,Low
+D4D7-3C3F,Annaliese,Hedingham,Technology,Machine Learning Engineer,No,8,117918,0.04099678342353836,Low
+07B2-D67A,Rossie,Everleigh,Sales,Manager,No,10,285620,0.04051874181133765,Low
+0F83-39C1,Samantha,Beames,Technology,Software Engineer,No,9,55485,0.04047450900274921,Low
+38EB-ADBD,Berton,Jorissen,Technology,Software Engineer,No,9,56546,0.040469850995733525,Low
+F265-79B0,Glenda,Peacock,Technology,Machine Learning Engineer,No,10,99936,0.040330871135910634,Low
+0C23-26DD,Bathsheba,Ablewhite,Sales,Sales Representative,No,9,81389,0.04005887681098344,Low
+D926-DED9,Sancho,Rawlingson,Technology,Analytics Manager,No,8,409998,0.03973048682094419,Low
+9811-F345,Wells,Mulholland,Technology,Data Scientist,No,9,142075,0.039671536105701656,Low
+F662-DEA5,Morley,Dmitriev,Technology,Data Scientist,No,9,89362,0.039369659068121676,Low
+C219-6C2E,Clerkclaude,Hinkins,Sales,Sales Executive,No,10,133468,0.03865159702796415,Low
+D906-B674,Uta,Melmar,Technology,Engineering Manager,No,10,259284,0.03852508404928681,Low
+1609-65E1,Vita,Cicchelli,Technology,Machine Learning Engineer,No,9,91407,0.03829209541644907,Low
+B975-943A,Winthrop,McCahill,Technology,Software Engineer,No,8,46285,0.03812403647810703,Low
+0145-DBFC,Keelia,Studde,Technology,Data Scientist,No,8,104268,0.037370662877492224,Low
+BD97-F94D,Cletus,Heintsch,Technology,Software Engineer,No,7,50614,0.03732329555369506,Low
+D3F6-A313,Alister,Gianullo,Technology,Software Engineer,No,7,50949,0.03690615643841508,Low
+3DB7-2942,Cordula,Upjohn,Technology,Engineering Manager,No,7,137012,0.03685656832848848,Low
+2C7D-F9F1,Jaye,Coxhell,Technology,Machine Learning Engineer,No,9,262409,0.036457752388035704,Low
+825E-0B3A,Kris,Barnes,Technology,Machine Learning Engineer,No,9,94791,0.03643840047303732,Low
+1FE3-22BF,Jinny,Vannet,Technology,Machine Learning Engineer,No,4,65642,0.03642743171588685,Low
+4886-62DF,Gabey,Trethowan,Technology,Senior Software Engineer,No,9,207456,0.03614616271101113,Low
+5468-EEE1,Forbes,Toretta,Technology,Senior Software Engineer,No,10,218406,0.035978156484031076,Low
+F838-C681,Shay,Casburn,Technology,Software Engineer,No,9,72688,0.03554048299277349,Low
+DC67-3B66,Tammie,Kingh,Technology,Software Engineer,No,6,24417,0.0354728811486248,Low
+D2BE-E6F6,Maud,Guerrier,Sales,Sales Executive,No,8,183189,0.03476633265689537,Low
+5B08-EF96,Karlen,Gulston,Technology,Data Scientist,No,10,77136,0.03475057370840548,Low
+C6A8-4E8A,Clayton,Hinemoor,Technology,Machine Learning Engineer,No,8,119083,0.034594204761262154,Low
+2698-A448,Linoel,Rambadt,Technology,Software Engineer,No,8,63511,0.034586329260765096,Low
+8ED3-4377,Giusto,Raynes,Technology,Software Engineer,No,9,78743,0.034583756896461995,Low
+12B5-11CC,Vitoria,MacVaugh,Technology,Software Engineer,No,10,70771,0.03417867260167211,Low
+CC7A-EE97,Ryan,Gaffey,Technology,Senior Software Engineer,No,8,168087,0.03341542593486564,Low
+96F4-896C,Kerwin,Wheadon,Technology,Analytics Manager,No,9,280756,0.03306722877221771,Low
+B303-8962,Lynne,Boomes,Sales,Sales Executive,No,9,136970,0.03299728959455473,Low
+9528-AA17,Jaquelin,Kite,Technology,Software Engineer,No,10,72794,0.03285498459999631,Low
+851C-E7E2,Sebastiano,Benes,Technology,Machine Learning Engineer,No,7,120049,0.03264579623171554,Low
+10CE-8403,Timmy,Reek,Technology,Senior Software Engineer,No,7,120225,0.03219869533516545,Low
+F890-975A,Hynda,Stonehouse,Technology,Engineering Manager,No,9,314656,0.031908284407383546,Low
+EBBD-37D4,Bonni,Coal,Sales,Sales Executive,No,10,98435,0.03166300657536497,Low
+DEB9-1BBF,Edna,Petrello,Technology,Software Engineer,No,8,155259,0.03153492068359415,Low
+A1DB-6C34,Catie,McCuish,Technology,Machine Learning Engineer,No,7,77039,0.030595540587690512,Low
+CA75-94D1,Avery,Larimer,Technology,Data Scientist,No,8,45989,0.030564314374991308,Low
+21B3-8491,Nicky,Janssens,Technology,Analytics Manager,No,9,244114,0.030210348727496138,Low
+757F-78FE,Timotheus,Esland,Technology,Machine Learning Engineer,No,6,52614,0.029551002874529005,Low
+95D7-1CE9,Ahmed,Sykes,Human Resources,HR Business Partner,No,10,309964,0.02940859854480493,Low
+58F5-C8FC,Julina,Coatsworth,Sales,Sales Executive,No,8,230381,0.029231064513693825,Low
+52DD-757F,Danielle,Viste,Technology,Machine Learning Engineer,No,10,92884,0.029217065521689296,Low
+267F-F71D,Liuka,Attenbrough,Technology,Senior Software Engineer,No,7,112728,0.029200303957487392,Low
+E62F-4FF7,Port,Lording,Technology,Machine Learning Engineer,No,7,92522,0.029194751321254476,Low
+AEEC-804D,Vannie,Kissell,Technology,Senior Software Engineer,No,4,69325,0.02896458674128623,Low
+1363-6BF9,Mikel,Worrall,Technology,Senior Software Engineer,No,9,189405,0.02896322260620845,Low
+F5CC-33FA,Ilario,Stearne,Sales,Sales Executive,No,6,106738,0.02890052128968162,Low
+6345-2F33,Ignacius,Streeter,Technology,Machine Learning Engineer,No,10,102964,0.02814134945477128,Low
+1C24-233B,Mendy,Beran,Technology,Machine Learning Engineer,No,9,145328,0.02796736912698374,Low
+4404-DE5A,Karina,Weddup,Technology,Software Engineer,No,10,68256,0.027467955939756775,Low
+DCFE-F601,Bertram,Abrahami,Technology,Senior Software Engineer,No,9,180561,0.027023645736253932,Low
+88B8-EB84,Crystal,McLleese,Technology,Engineering Manager,No,10,357371,0.026969550990971675,Low
+B785-D8F8,Ruprecht,Blatchford,Technology,Software Engineer,No,10,78672,0.026843868583293917,Low
+9DB2-76B3,Buck,Klawi,Sales,Sales Executive,No,10,116966,0.02636156641856789,Low
+AF58-5D1B,Jeri,MacDiarmid,Technology,Software Engineer,No,9,60585,0.026249781538368558,Low
+549F-B3E7,Arlyne,Paylie,Sales,Sales Executive,No,9,109747,0.026179261991124584,Low
+D5DA-363A,Rickey,Shere,Sales,Sales Executive,No,10,71201,0.025667949044867425,Low
+A91B-7DC5,Stephanie,Harradence,Technology,Machine Learning Engineer,No,9,110069,0.025640613140184124,Low
+A2FB-2D5D,Lebbie,Poure,Technology,Analytics Manager,No,10,482510,0.025161101521215142,Low
+AEDB-BB62,Munmro,Ledamun,Technology,Machine Learning Engineer,No,10,264285,0.02491351678558855,Low
+2551-DD9B,Quintana,Di Franceshci,Technology,Senior Software Engineer,No,8,181244,0.024704048403415096,Low
+6CAD-47F0,Tommy,Cawthorn,Technology,Machine Learning Engineer,No,9,99602,0.02301536721599695,Low
+FB5B-C127,Ameline,Hawton,Technology,Software Engineer,No,7,70068,0.022985684808713092,Low
+A4A4-F49C,Nichols,Baty,Technology,Senior Software Engineer,No,10,97542,0.022786153781762214,Low
+5BDE-7102,Rafaela,Smurfit,Technology,Engineering Manager,No,6,184441,0.022779640584325377,Low
+64BA-99F0,Kristina,Chanson,Technology,Engineering Manager,No,9,309141,0.02272465198175656,Low
+1B7F-73A9,Jacques,Verne,Technology,Software Engineer,No,8,42721,0.021984877014906385,Low
+A184-3B30,Ruperto,Ciccotto,Technology,Software Engineer,No,7,55778,0.021521575206702403,Low
+55D6-1423,Benyamin,Wasielewicz,Technology,Machine Learning Engineer,No,10,76826,0.021307401906489287,Low
+1F12-DDDA,Farly,Drinan,Technology,Software Engineer,No,9,111294,0.021029575731426366,Low
+0240-4D29,Kaylil,Blenkiron,Technology,Software Engineer,No,8,77269,0.020587081499083906,Low
+3D71-8DC2,Alix,Blazejewski,Sales,Sales Executive,No,10,147098,0.020220059749375307,Low
+5988-3855,Marthe,Mattisson,Technology,Software Engineer,No,8,98693,0.02000643099919893,Low
+277A-A6FA,Annabela,Pablos,Technology,Machine Learning Engineer,No,10,272175,0.01929349719554805,Low
+4FC2-A40D,Gayle,Riseley,Technology,Engineering Manager,No,10,316725,0.019165627182827456,Low
+2F85-AF81,Cassandre,Joubert,Technology,Senior Software Engineer,No,10,167089,0.01899381003737436,Low
+134B-4157,Stearne,Axelbee,Technology,Analytics Manager,No,9,513608,0.018885824362965063,Low
+A9EB-9E41,Jacki,Mitro,Technology,Machine Learning Engineer,No,10,228438,0.01788370140673758,Low
+7C80-94E0,Celie,Jedrys,Technology,Machine Learning Engineer,No,9,88726,0.01778261136241352,Low
+F93D-CB5A,Zondra,Duigenan,Technology,Senior Software Engineer,No,10,120858,0.013262691203815275,Low
+5C03-1009,Willetta,Lurriman,Technology,Engineering Manager,No,10,316208,0.013070690176219743,Low
+BE93-0736,Lucas,Oran,Technology,Senior Software Engineer,No,10,117151,0.012999599804007184,Low
+5222-EBE1,Saxe,Theodoris,Technology,Machine Learning Engineer,No,10,194823,0.011355228237167232,Low
+63DA-AA21,Diannne,Choules,Technology,Engineering Manager,No,10,436813,0.010583157024509455,Low
+C0A1-EB7D,Leona,McKnish,Technology,Senior Software Engineer,No,10,111294,0.00947638815401797,Low
+DE6C-86FC,Beitris,McIlwraith,Technology,Software Engineer,No,9,130665,0.009236097485921685,Low
+4565-62DE,Travis,Janota,Technology,Machine Learning Engineer,No,8,155506,0.007675057956810036,Low
+D836-B375,Ellette,McKean,Technology,Software Engineer,No,9,91563,0.007635868221112485,Low
