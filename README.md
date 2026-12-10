@@ -2,7 +2,8 @@
 
 **Project Name:** Human Resources (HR) Workforce Analytics & Attrition Forecasting  
 **Instructor:** Eng. / Dr. Islam Atef  
-**GitHub Repository:** [Human-Resources-Dataset-Analysis](https://github.com/gdrghhktttrtrg-beep/Human-Resources-Dataset-Analysis)
+**GitHub Repository:** [Human-Resources-Dataset-Analysis](https://github.com/gdrghhktttrtrg-beep/Human-Resources-Dataset-Analysis)  
+**Project Dataset & Files (Google Drive):** [Access Project Folder](https://drive.google.com/drive/folders/1pP6Ql4_gMMDDR3HooT8DiLOBu0LIySm1?usp=drive_link)
 
 ---
 
