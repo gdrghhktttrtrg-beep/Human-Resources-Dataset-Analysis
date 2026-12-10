@@ -1,66 +1,31 @@
-# Human Resources Dataset Analysis
-Project Overview
-This project presents an end-to-end **Human Resources (HR)
-Analytics** workflow designed to uncover the key drivers behind
-employee attrition, job satisfaction, compensation disparities, and
-workforce performance. Using a multi-table HR dataset (~8,200 total
-records across 5 relational tables), the project spans data modeling,
-preprocessing, exploratory SQL/Python analysis, predictive
-forecasting, and interactive Tableau dashboarding to support data
-driven retention decisions.
-Dataset Architecture
-The dataset consists of **5 relational tables** covering employee
-demographics, compensation, tenure, and historical performance
-reviews (2013–2022): * **`Employee.csv`** (`1,470` rows × `23`
-columns): Core employee records including demographics, department,
-job role, salary, tenure, and attrition status (`1,233` active
-employees vs. `237` attrited employees — **~16.1% attrition rate**).
-* **`PerformanceRating.csv`** (`6,709` rows × `11` columns):
-Historical performance and satisfaction logs tracking self-ratings,
-manager ratings, training opportunities, and satisfaction scores. *
-**`EducationLevel.csv`** (`5` rows × `2` columns): Lookup table
-mapping education IDs to degree levels. * **`RatingLevel.csv`** (`5`
-rows × `2` columns): Lookup table defining performance rating scales
-(1–5). * **`SatisfiedLevel.csv`** (`5` rows × `2` columns): Lookup
-table defining satisfaction score labels (1–5).
-Tech Stack & Tools *
-Data Cleaning & EDA:** Python (`Pandas`, `Matplotlib`, `Seaborn`),
-SQL * **Forecasting & Machine Learning:** Python (`scikit-learn`) *
-data Modeling & Visualization:** Tableau Public, Relational Schema /
-ERD Modeling
-Project Roadmap & Phases
-Week 1: Data Modeling, Cleaning & Preprocessing** * Built the
-relational data model connecting the core `Employee` and
-`PerformanceRating` tables with the three lookup tables. * Audited
-all tables for missing values, duplicate records, data types, and
-logical range constraints (age, salary, tenure). * Standardized
-column names, stripped extra whitespace from text fields, and
-converted date columns (`HireDate`, `ReviewDate`) to proper
-`datetime` formats. * Documented minor data anomalies in the reviews
-table (`1,141` reviews logged prior to hire date and `823` records
-where training taken exceeded training offered) and exported all 5
-cleaned tables as CSV files
-Week 2: Exploratory Data Analysis (EDA)** * Formulated and answered
-key business questions for HR decision-makers using SQL and Python
-(`Pandas`, `Matplotlib`), exploring relationships between attrition,
-demographics, tenure, job roles, compensation, and satisfaction
-levels.
-Week 3: Predictive Forecasting & Trend Analysis** * Developed
-forecasting and classification models using `scikit-learn` to
-identify workforce trends and flag high flight-risk employee segments.
-* Generated trend and forecasting visualizations to quantify
-attrition risk factors
-Week 4: Interactive Tableau Dashboard & Reporting** * Designed an
-interactive multi-dashboard **Tableau Story** covering: * **Executive
-Overview:** Headcount, active employees, attrition count, and overall
-attrition rate KPIs. * **Compensation & Satisfaction:** Salary
-breakdowns by role and education, gender pay gap analysis, and
-manager vs. self-rating comparisons. * **Flight-Risk Action View:**
-High-risk roles and actionable employee retention tracking. *
-Compiled final insights and strategic recommendations into an
-executive presentation and report.
-Key Deliverables
-Cleaned & standardized CSV datasets (`*_cleaned.csv`) * Data
-preprocessing & exploratory analysis Jupyter/Colab notebooks *
-Predictive modeling & forecasting plots * Interactive Tableau Public
-visualization workbook & final presentation ```[cite: 6, 7
+Human Resources Dataset Analysis
+Project Name:Human Resources (HR) Workforce Analytics & Attrition Forecasting
+Project Idea:This project provides an end-to-end data analysis of a multi-table Human Resources dataset (8,200 total records across 1,470 employees, 6,709 performance reviews, and lookup tables) to uncover key drivers of employee attrition, job satisfaction, compensation structure, and performance trends. By combining data cleaning, exploratory data analysis (EDA), machine learning forecasting, and interactive Tableau dashboards, the project empowers HR decision-makers to identify flight-risk employees and improve retention strategies.
+Team Members:
+Jessica Refaat 
+Mohamed mostafa osman
+Rawan mohamed
+Rana sayed 
+Work Plan: Stage | Workflow Phase | Key Activities & Deliverables | Tools & Technologies
+Stage 1: Data Cleaning & Preprocessing Audited raw multi-table records, standardized formatting, resolved missing values, fixed logical anomalies (such as performance reviews logged prior to hire dates and outlier training counts), and exported clean datasets. Python (Pandas, NumPy), Google Colab 
+Stage 2 :Relational Data Modeling Designed the entity-relationship schema, defined primary and foreign keys across employee, performance, and lookup tables, and validated referential integrity for analytical querying.SQL, ERD Modeling 
+Stage 3: | Exploratory Data Analysis (EDA) Formulated key business questions and analyzed workforce demographics, salary distributions, department-level turnover, and satisfaction drivers through statistical summaries and visual charts.SQL, Python (Pandas, Matplotlib, Seaborn) 
+Stage 4  Predictive Modeling & Forecasting Engineered relevant HR features and trained machine learning classification/forecasting models to identify high flight-risk segments and project future workforce attrition trends. Python (Scikit-learn, Pandas, Matplotlib) 
+Stage 5  Dashboard & Executive Reporting | Built a multi-dashboard interactive Tableau Story covering Executive Overview, Compensation & Satisfaction, and Flight-Risk Action Tables, supported by a final analytical report and presentation. (Tableau Public, PowerPoint)
+Roles & Responsibilities: 
+Jessica Refaat: End-to-end Data Cleaning & Preprocessing (Python/Pandas)
+Mohamed mostafa : Relational Data Modeling, SQL Database Querying, Business KPI Definition, and Metric Validation. 
+Rana sayed: Feature Engineering, Predictive Modeling (`scikit-learn`), and Forecasting Visualizations.
+Rawan mohamed: Interactive Tableau Dashboard & Story Design.
+Key Performance Indicators (KPIs):
+Total Workforce Headcount: 1,470 employees segmented by department, job role, and tenure.
+Active Employees vs. Attrition Count: Direct comparison of retained personnel versus departed staff
+Overall Attrition Rate:16% turnover benchmark analyzed across age brackets, income tiers, and satisfaction levels.
+Average Monthly Income & Gender Pay Gap: Compensation benchmarking across job roles, education levels, and gender. 
+Job & Environment Satisfaction Scores: Employee sentiment metrics correlated with retention and performance.
+Performance Evaluation Alignment: Comparison of Manager Ratings vs. Self Ratings across 6,709 review records.
+High Flight-Risk Headcount:Identification of employees flagged with elevated turnover probability for proactive HR intervention.
+Instructor Eng. / Dr. [Islam Atef] 
+Git hub link : https://github.com/gdrghhktttrtrg-beep/Human-Resources-Dataset-Analysis
+
+
